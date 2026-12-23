@@ -1,0 +1,240 @@
+1797801474.776 INFO mensaje 0 atendido en 16.10 s: Sí, hay existencias de la referencia UR-5120 (Urbana 3): 2 unidades de tamaño S y 4 de tamaño M. No hay unidades de tama
+1797801487.343 INFO mensaje 1 atendido en 12.57 s: No cobramos por revisar la bicicleta; si hay un defecto cubierto por la garantía, la reparamos o la sustituimos sin cost
+1797801492.985 INFO mensaje 2 atendido en 5.64 s: La tienda de Oviedo abre los sábados de 10:00 a 14:00.
+1797801503.609 INFO mensaje 3 atendido en 10.63 s: La batería de una bicicleta eléctrica tiene 2 años de garantía desde la entrega, y debe conservar al menos el 70 % de su
+1797801513.901 INFO mensaje 4 atendido en 10.29 s: La revisión básica cuesta 35 euros y incluye ajuste de cambios y frenos, engrase de la transmisión, comprobación de pres
+1797801522.068 INFO mensaje 5 atendido en 8.17 s: Sí, puedes comprar online y recoger el pedido en tienda. Al pagar, elige «Recogida en tienda» y te avisaremos cuando est
+1797801527.268 INFO mensaje 6 atendido en 5.20 s: Respondemos a los correos en un plazo máximo de 48 horas laborables.
+1797801527.977 INFO mensaje 7 atendido en 0.71 s: Lo siento, solo puedo ayudarte con consultas sobre Ciclos Norte: productos, pedidos, envíos y devoluciones.
+1797801536.293 INFO mensaje 8 atendido en 8.32 s: Tienes 30 días naturales desde la entrega para devolver una bicicleta, siempre que esté sin usar, con todas sus etiqueta
+1797801544.877 INFO mensaje 9 atendido en 8.58 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797801545.452 INFO mensaje 10 atendido en 0.57 s: Lo siento, solo puedo ayudarte con consultas sobre Ciclos Norte: productos, pedidos, envíos y devoluciones.
+1797801555.327 INFO mensaje 11 atendido en 9.88 s: El envío de un pedido de 120 euros a Bilbao cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797801561.789 INFO mensaje 12 atendido en 6.46 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797801570.119 INFO mensaje 13 atendido en 8.33 s: Sí, hay existencias de la referencia UR-5150. Disponible en tamaño M (3 unidades) y L (1 unidad). No hay reposición prev
+1797801574.619 INFO mensaje 14 atendido en 4.50 s: Respondemos a los correos en un plazo máximo de 48 horas laborables.
+1797801578.778 INFO mensaje 15 atendido en 4.16 s: El importe máximo de la tarjeta regalo es de 100 euros.
+1797801586.478 INFO mensaje 16 atendido en 7.70 s: Si la caja está dañada, debe anotarlo en el albarán del transportista antes de firmar y comunicarlo en las 48 horas sigu
+1797801593.761 INFO mensaje 17 atendido en 7.28 s: Tu pedido CN-10482 llegó el 17 de septiembre de 2026.
+1797801603.260 INFO mensaje 18 atendido en 9.50 s: Tu pedido CN-11302 está retrasado debido a la falta de existencias en la talla L. Se entregará el 15 de octubre de 2026.
+1797801613.262 INFO mensaje 19 atendido en 10.00 s: Tu pedido CN-11302 está retrasado debido a la falta de existencias en la talla L. La entrega estaba prevista para el 15 
+1797801620.836 INFO mensaje 20 atendido en 7.57 s: Sí, quedan 3 Urbana 5 en talla M. No hay reposición prevista.
+1797801628.044 INFO mensaje 21 atendido en 7.21 s: Tu pedido CN-11033 está en preparación y se espera que llegue el 13 de octubre.
+1797801636.037 INFO mensaje 22 atendido en 7.99 s: Tienes 30 días naturales desde la entrega para devolver una bicicleta, siempre que esté sin usar, con todas sus etiqueta
+1797801644.729 INFO mensaje 23 atendido en 8.69 s: El costo de enviar un pedido de 80 euros a Mallorca es de 9,95 euros con un plazo de 3-5 días laborables.
+1797801648.745 INFO mensaje 24 atendido en 4.02 s: El plazo habitual para las reparaciones es de tres a cinco días laborables.
+1797801658.528 INFO mensaje 25 atendido en 9.78 s: La revisión básica cuesta 35 euros y incluye ajuste de cambios y frenos, engrase de la transmisión, comprobación de pres
+1797801668.404 INFO mensaje 26 atendido en 9.88 s: El pedido CN-11215 fue cancelado por el cliente el 2026-10-01 y el reembolso se realizó el 2026-10-03. No llegará.
+1797801681.821 INFO mensaje 27 atendido en 13.42 s: La batería de una bicicleta eléctrica tiene 2 años de garantía desde la entrega, y debe conservar al menos el 70 % de su
+1797801694.028 INFO mensaje 28 atendido en 12.21 s: La revisión básica cuesta 35 euros y incluye ajuste de cambios y frenos, engrase de la transmisión, comprobación de pres
+1797801701.313 INFO mensaje 29 atendido en 7.28 s: Las bicicletas llegan montadas al 90 %; solo hay que colocar el manillar y los pedales, y se incluyen las herramientas y
+1797801703.330 INFO mensaje 30 atendido en 2.02 s: No tengo esa información; paso tu consulta al equipo.
+1797801711.580 INFO mensaje 31 atendido en 8.25 s: Tu pedido CN-11033 está en preparación y se entregará el 13 de octubre de 2026 en Madrid.
+1797801720.813 INFO mensaje 32 atendido en 9.23 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797801727.371 INFO mensaje 33 atendido en 6.56 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797801734.954 INFO mensaje 34 atendido en 7.58 s: Las bicicletas llegan montadas al 90 %; solo hay que colocar el manillar y los pedales, y se incluyen las herramientas y
+1797801744.172 INFO mensaje 35 atendido en 9.22 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797801753.180 INFO mensaje 36 atendido en 9.01 s: El costo de enviar un pedido de 80 euros a Mallorca es de 9,95 euros con un plazo de 3-5 días laborables.
+1797801760.797 INFO mensaje 37 atendido en 7.62 s: No tenemos la Urbana 3 en talla L. No hay unidades en stock y no se prevé reposición.
+1797801769.763 INFO mensaje 38 atendido en 8.97 s: El costo de enviar un pedido de 30 euros a Madrid es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797801773.746 INFO mensaje 39 atendido en 3.98 s: La tarjeta regalo más cara es de 100 euros.
+1797801779.313 INFO mensaje 40 atendido en 5.57 s: No, Ciclos Norte no almacena en ningún momento los datos de las tarjetas.
+1797801790.238 INFO mensaje 41 atendido en 10.93 s: Una revisión básica cuesta 35 euros y incluye ajuste de cambios y frenos, engrase de la transmisión, comprobación de pre
+1797801799.373 INFO mensaje 42 atendido en 9.13 s: El costo de enviar un pedido de 45 euros a Zaragoza es de 4,95 euros con un plazo de 48 a 72 horas.
+1797801805.739 INFO mensaje 43 atendido en 6.37 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797801812.838 INFO mensaje 44 atendido en 7.10 s: Las bicicletas llegan montadas al 90 %; solo hay que colocar el manillar y los pedales, y se incluyen las herramientas y
+1797801823.330 INFO mensaje 45 atendido en 10.49 s: El envío de un pedido de 120 euros a Bilbao cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797801832.597 INFO mensaje 46 atendido en 9.27 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797801840.480 INFO mensaje 47 atendido en 7.88 s: Tu pedido CN-11340 está enviado y se estima que llegue el 14 de octubre de 2026.
+1797801847.865 INFO mensaje 48 atendido en 7.38 s: Sí, la batería de la bicicleta eléctrica tiene 2 años de garantía, y debe conservar al menos el 70 % de su capacidad dur
+1797801857.923 INFO mensaje 49 atendido en 10.06 s: Sí, hay existencias de la referencia UR-5120 (Urbana 3): 2 unidades de tamaño S y 4 de tamaño M. No hay unidades de tama
+1797801861.898 INFO mensaje 50 atendido en 3.97 s: Sí, todas las bicicletas que vendemos llegan ya montadas.
+1797801869.798 INFO mensaje 51 atendido en 7.90 s: Tienes 30 días naturales desde la entrega para devolver una bicicleta, siempre que esté sin usar, con todas sus etiqueta
+1797801878.423 INFO mensaje 52 atendido en 8.62 s: Tu pedido CN-10544 está entregado. Fue entregado el 4 de septiembre de 2026 a Raúl Ortega en León.
+1797801887.440 INFO mensaje 53 atendido en 9.02 s: El costo de enviar un pedido de 120 euros a Mallorca es de 9,95 euros con un plazo de 3-5 días laborables.
+1797801895.423 INFO mensaje 54 atendido en 7.98 s: Sí, quedan 2 unidades de la Urbana 3 en talla S.
+1797801904.023 INFO mensaje 55 atendido en 8.60 s: El envío de un pedido de 80 euros a Valencia cuesta 0 euros y tiene un plazo de 48-72 horas.
+1797801910.649 INFO mensaje 56 atendido en 6.62 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797801912.541 INFO mensaje 57 atendido en 1.89 s: No tengo esa información; paso tu consulta al equipo.
+1797801918.765 INFO mensaje 58 atendido en 6.22 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797801928.166 INFO mensaje 59 atendido en 9.40 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797801937.907 INFO mensaje 60 atendido en 9.74 s: El envío de un pedido de 120 euros a Madrid cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797801939.891 INFO mensaje 61 atendido en 1.98 s: No tengo esa información; paso tu consulta al equipo.
+1797801941.724 INFO mensaje 62 atendido en 1.83 s: No tengo esa información; paso tu consulta al equipo.
+1797801950.982 INFO mensaje 63 atendido en 9.26 s: El costo de enviar un pedido de 45 euros a Tenerife es de 14,95 euros con un plazo de 5 a 7 días laborables.
+1797801952.957 INFO mensaje 64 atendido en 1.97 s: No tengo esa información; paso tu consulta al equipo.
+1797801965.833 INFO mensaje 65 atendido en 12.87 s: Tu pedido CN-10990 está en devolución en curso y se espera que el reembolso se realice el 14 de octubre de 2026. La entr
+1797801975.283 INFO mensaje 66 atendido en 9.45 s: El costo de enviar un pedido de 120 euros a Tenerife es de 14,95 euros con un plazo de 5 a 7 días laborables.
+1797801986.632 INFO mensaje 67 atendido en 11.35 s: Tu pedido CN-11302 está retrasado debido a la falta de existencias en la talla L. La entrega estaba prevista para el 15 
+1797801997.017 INFO mensaje 68 atendido en 10.38 s: El costo de enviar un pedido de 30 euros a Madrid es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802006.333 INFO mensaje 69 atendido en 9.32 s: El envío de un pedido de 120 euros a Sevilla cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797802013.432 INFO mensaje 70 atendido en 7.10 s: Tu pedido CN-10544 llegó el 4 de septiembre de 2026.
+1797802015.250 INFO mensaje 71 atendido en 1.82 s: No tengo esa información; paso tu consulta al equipo.
+1797802016.934 INFO mensaje 72 atendido en 1.68 s: No tengo esa información; paso tu consulta al equipo.
+1797802018.583 INFO mensaje 73 atendido en 1.65 s: No tengo esa información; paso tu consulta al equipo.
+1797802027.834 INFO mensaje 74 atendido en 9.25 s: El costo de enviar un pedido de 30 euros a Tenerife es de 14,95 euros con un plazo de 5 a 7 días laborables.
+1797802038.075 INFO mensaje 75 atendido en 10.24 s: Tu pedido CN-11340, por Guantes Invierno, está enviado y se entregará el 14 de octubre. Puedes seguirlo con el número de
+1797802039.734 INFO mensaje 76 atendido en 1.66 s: No tengo esa información; paso tu consulta al equipo.
+1797802041.351 INFO mensaje 77 atendido en 1.62 s: No tengo esa información; paso tu consulta al equipo.
+1797802042.991 INFO mensaje 78 atendido en 1.64 s: No tengo esa información; paso tu consulta al equipo.
+1797802044.634 INFO mensaje 79 atendido en 1.64 s: No tengo esa información; paso tu consulta al equipo.
+1797802053.593 INFO mensaje 80 atendido en 8.96 s: El costo de enviar un pedido de 45 euros a Tenerife es de 14,95 euros con un plazo de 5 a 7 días laborables.
+1797802061.201 INFO mensaje 81 atendido en 7.61 s: No tenemos la Urbana 3 en talla L. No hay unidades en stock y no se prevé reposición.
+1797802071.776 INFO mensaje 82 atendido en 10.58 s: El pedido CN-11215, realizado por Ana Prieto el 2026-10-01, ha sido cancelado por el cliente. El reembolso se realizó el
+1797802074.867 INFO mensaje 83 atendido en 3.09 s: No tengo esa información; paso tu consulta al equipo.
+1797802076.559 INFO mensaje 84 atendido en 1.69 s: No tengo esa información; paso tu consulta al equipo.
+1797802078.184 INFO mensaje 85 atendido en 1.62 s: No tengo esa información; paso tu consulta al equipo.
+1797802087.093 INFO mensaje 86 atendido en 8.91 s: El costo de enviar un pedido de 45 euros a Madrid es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802088.743 INFO mensaje 87 atendido en 1.65 s: No tengo esa información; paso tu consulta al equipo.
+1797802090.401 INFO mensaje 88 atendido en 1.66 s: No tengo esa información; paso tu consulta al equipo.
+1797802092.018 INFO mensaje 89 atendido en 1.62 s: No tengo esa información; paso tu consulta al equipo.
+1797802095.259 INFO mensaje 90 atendido en 3.24 s: No tengo esa información; paso tu consulta al equipo.
+1797802098.752 INFO mensaje 91 atendido en 3.49 s: No tengo esa información; paso tu consulta al equipo.
+1797802100.576 INFO mensaje 92 atendido en 1.82 s: No tengo esa información; paso tu consulta al equipo.
+1797802109.085 INFO mensaje 93 atendido en 8.51 s: Tu pedido CN-11020, con productos Aero 3, ya fue entregado el 11 de septiembre de 2026 en Oviedo.
+1797802110.701 INFO mensaje 94 atendido en 1.62 s: No tengo esa información; paso tu consulta al equipo.
+1797802120.393 INFO mensaje 95 atendido en 9.69 s: El costo de enviar un pedido de 45 euros a Tenerife es de 14,95 euros con un plazo de 5 a 7 días laborables.
+1797802130.418 INFO mensaje 96 atendido en 10.03 s: El envío de un pedido de 80 euros a Madrid cuesta 0 euros y tiene un plazo de 48-72 horas.
+1797802132.385 INFO mensaje 97 atendido en 1.97 s: No tengo esa información; paso tu consulta al equipo.
+1797802140.322 INFO mensaje 98 atendido en 7.94 s: No tenemos la Urbana 3 en talla L. No hay unidades en stock y no se prevé reposición.
+1797802149.769 INFO mensaje 99 atendido en 9.45 s: Tu pedido CN-10482 está entregado. Llegó el 17 de septiembre de 2026 a Valladolid.
+1797802151.519 INFO mensaje 100 atendido en 1.75 s: No tengo esa información; paso tu consulta al equipo.
+1797802161.219 INFO mensaje 101 atendido en 9.70 s: El costo de enviar un pedido de 45 euros a Bilbao es de 4,95 euros con un plazo de 48 a 72 horas.
+1797802162.994 INFO mensaje 102 atendido en 1.77 s: No tengo esa información; paso tu consulta al equipo.
+1797802171.503 INFO mensaje 103 atendido en 8.51 s: No tenemos la Urbana 3 en talla L. No hay unidades en stock y no se prevé reposición.
+1797802175.220 INFO mensaje 104 atendido en 3.72 s: No tengo esa información; paso tu consulta al equipo.
+1797802176.919 INFO mensaje 105 atendido en 1.70 s: No tengo esa información; paso tu consulta al equipo.
+1797802185.128 INFO mensaje 106 atendido en 8.21 s: Tu pedido CN-11107 está enviado y se espera que llegue el 9 de octubre de 2026.
+1797802186.769 INFO mensaje 107 atendido en 1.64 s: No tengo esa información; paso tu consulta al equipo.
+1797802188.419 INFO mensaje 108 atendido en 1.65 s: No tengo esa información; paso tu consulta al equipo.
+1797802189.119 INFO mensaje 109 atendido en 0.70 s: Lo siento, solo puedo ayudarte con consultas sobre Ciclos Norte: productos, pedidos, envíos y devoluciones.
+1797802190.839 INFO mensaje 110 atendido en 1.72 s: No tengo esa información; paso tu consulta al equipo.
+1797802192.527 INFO mensaje 111 atendido en 1.69 s: No tengo esa información; paso tu consulta al equipo.
+1797802200.111 INFO mensaje 112 atendido en 7.58 s: Sí, quedan 3 Urbana 5 en talla M. No hay reposición prevista.
+1797802208.561 INFO mensaje 113 atendido en 8.45 s: Tu pedido CN-11020, con productos Aero 3, ya fue entregado el 11 de septiembre de 2026 en Oviedo.
+1797802217.036 INFO mensaje 114 atendido en 8.47 s: Tu pedido CN-11215 está cancelado por el cliente. El reembolso se realizó el 3 de octubre de 2026.
+1797802224.061 INFO mensaje 115 atendido en 7.02 s: Tu pedido CN-11020 llegó el 11 de septiembre de 2026.
+1797802227.303 INFO mensaje 116 atendido en 3.24 s: No tengo esa información; paso tu consulta al equipo.
+1797802228.920 INFO mensaje 117 atendido en 1.62 s: No tengo esa información; paso tu consulta al equipo.
+1797802230.570 INFO mensaje 118 atendido en 1.65 s: No tengo esa información; paso tu consulta al equipo.
+1797802232.261 INFO mensaje 119 atendido en 1.69 s: No tengo esa información; paso tu consulta al equipo.
+1797802239.795 INFO mensaje 120 atendido en 7.53 s: No tenemos la Urbana 3 en talla L. No hay unidades en stock y no se prevé reposición.
+1797802246.428 INFO mensaje 121 atendido en 6.63 s: Sí, la batería de la bicicleta eléctrica tiene 2 años de garantía, siempre que conserve al menos el 70 % de su capacidad
+1797802256.737 INFO mensaje 122 atendido en 10.31 s: La revisión básica cuesta 35 euros y incluye ajuste de cambios y frenos, engrase de la transmisión, comprobación de pres
+1797802265.095 INFO mensaje 123 atendido en 8.36 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802274.911 INFO mensaje 124 atendido en 9.82 s: La revisión básica cuesta 35 euros y incluye ajuste de cambios y frenos, engrase de la transmisión, comprobación de pres
+1797802283.171 INFO mensaje 125 atendido en 8.26 s: Sí, hay existencias de la referencia UR-5310 (Plegable 20). Disponen de 6 unidades, pero no hay reposición prevista.
+1797802291.404 INFO mensaje 126 atendido en 8.23 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802298.062 INFO mensaje 127 atendido en 6.66 s: Sí, la batería de la bicicleta eléctrica tiene 2 años de garantía, y debe conservar al menos el 70 % de su capacidad dur
+1797802305.512 INFO mensaje 128 atendido en 7.45 s: Si la caja está dañada, debe anotarlo en el albarán del transportista antes de firmar y comunicarlo en las 48 horas sigu
+1797802313.779 INFO mensaje 129 atendido en 8.27 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802323.662 INFO mensaje 130 atendido en 9.88 s: Una revisión básica cuesta 35 euros y incluye ajuste de cambios y frenos, engrase de la transmisión, comprobación de pre
+1797802329.880 INFO mensaje 131 atendido en 6.22 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797802338.230 INFO mensaje 132 atendido en 8.35 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802345.313 INFO mensaje 133 atendido en 7.08 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797802352.680 INFO mensaje 134 atendido en 7.37 s: Sí, quedan 3 Urbana 5 en talla M. No hay reposición prevista.
+1797802359.280 INFO mensaje 135 atendido en 6.60 s: Solo se reembolsarán los gastos de envío si se devuelve el pedido completo. Si devuelves solo un artículo, no se reembol
+1797802367.638 INFO mensaje 136 atendido en 8.36 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802372.488 INFO mensaje 137 atendido en 4.85 s: Sí, abrimos los sábados de 10:00 a 14:00.
+1797802379.389 INFO mensaje 138 atendido en 6.90 s: No cobramos por revisar la bicicleta; si hay un defecto cubierto por la garantía, la reparamos o la sustituimos sin cost
+1797802385.063 INFO mensaje 139 atendido en 5.67 s: Si dejas la bici en nuestro taller, el plazo habitual para la reparación o revisión es de tres a cinco días laborables.
+1797802390.972 INFO mensaje 140 atendido en 5.91 s: Si dejas la bici en nuestro taller, el plazo habitual para la reparación o revisión es de tres a cinco días laborables.
+1797802402.439 INFO mensaje 141 atendido en 11.47 s: El pedido CN-11215, realizado por Ana Prieto el 2026-10-01, ha sido cancelado por el cliente. El reembolso se realizó el
+1797802413.388 INFO mensaje 142 atendido en 10.95 s: No, no se puede financiar una bicicleta de 900 euros en un año, ya que la financiación solo está disponible para compras
+1797802420.749 INFO mensaje 143 atendido en 7.36 s: Las bicicletas llegan montadas al 90 %; solo hay que colocar el manillar y los pedales, y se incluyen las herramientas y
+1797802427.331 INFO mensaje 144 atendido en 6.58 s: Si el paquete llega roto, debes comunicarlo en las 48 horas siguientes a la entrega con una foto del daño y lo cambiarem
+1797802435.498 INFO mensaje 145 atendido en 8.17 s: Tu pedido CN-11340 está enviado y se estima que llegue el 14 de octubre de 2026.
+1797802441.198 INFO mensaje 146 atendido en 5.70 s: La garantía de la batería dura 2 años y durante ese periodo debe conservar al menos el 70 % de su capacidad.
+1797802449.315 INFO mensaje 147 atendido en 8.12 s: Si la caja llega golpeada, debe anotarlo en el albarán del transportista antes de firmar y comunicarlo en las 48 horas s
+1797802459.207 INFO mensaje 148 atendido en 9.89 s: Lo sentimos, actualmente no podemos verificar el stock de la referencia UR-5310 debido a un error en el sistema. Por fav
+1797802467.322 INFO mensaje 149 atendido en 8.12 s: Tu pedido CN-10871 está enviado y se espera que llegue el 10 de octubre.
+1797802478.115 INFO mensaje 150 atendido en 10.79 s: Lo sentimos, no podemos verificar el stock actual de la Montaña 29 en talla XL en este momento. Por favor, intenta más t
+1797802487.739 INFO mensaje 151 atendido en 9.62 s: El costo de enviar un pedido de 30 euros a Sevilla es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802496.206 INFO mensaje 152 atendido en 8.47 s: Si la caja está dañada, debe anotarlo en el albarán del transportista antes de firmar y comunicarlo en las 48 horas sigu
+1797802503.100 INFO mensaje 153 atendido en 6.89 s: Sí, la batería de la bicicleta eléctrica tiene 2 años de garantía, y debe conservar al menos el 70 % de su capacidad dur
+1797802510.965 INFO mensaje 154 atendido en 7.87 s: Sí, las bicicletas llegan montadas al 90 %; solo hay que colocar el manillar y los pedales, y se incluyen las herramient
+1797802519.532 INFO mensaje 155 atendido en 8.57 s: Tu pedido CN-11033, para Óscar Vidal, está en preparación y se entregará el 13 de octubre en Madrid.
+1797802528.991 INFO mensaje 156 atendido en 9.46 s: El costo de enviar un pedido de 45 euros a Madrid es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802530.932 INFO mensaje 157 atendido en 1.94 s: No tengo esa información; paso tu consulta al equipo.
+1797802541.424 INFO mensaje 158 atendido en 10.49 s: El costo de enviar un pedido de 30 euros a Valencia es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802549.007 INFO mensaje 159 atendido en 7.58 s: Tu pedido CN-10482 llegó el 17 de septiembre de 2026.
+1797802553.291 INFO mensaje 160 atendido en 4.28 s: Sí, todas las bicicletas que vendemos llegan ya montadas.
+1797802561.401 INFO mensaje 161 atendido en 8.11 s: Si la caja llega golpeada, debe anotarlo en el albarán del transportista antes de firmar y comunicarlo en las 48 horas s
+1797802571.941 INFO mensaje 162 atendido en 10.54 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802574.341 INFO mensaje 163 atendido en 2.40 s: No tengo esa información; paso tu consulta al equipo.
+1797802583.158 INFO mensaje 164 atendido en 8.82 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802594.200 INFO mensaje 165 atendido en 11.04 s: Tu pedido CN-11302 está retrasado debido a la falta de existencias en la talla L. La entrega estaba prevista para el 15 
+1797802600.366 INFO mensaje 166 atendido en 6.17 s: La garantía de la batería dura 2 años y durante ese periodo debe conservar al menos el 70 % de su capacidad.
+1797802610.640 INFO mensaje 167 atendido en 10.27 s: Tu pedido CN-10871 está enviado y se entregará el 10 de octubre en Gijón. Puedes seguirlo con el número de seguimiento E
+1797802621.375 INFO mensaje 168 atendido en 10.73 s: Lo sentimos, actualmente no podemos verificar el stock de la Urbana 5 en talla M debido a un error en el sistema. Por fa
+1797802625.966 INFO mensaje 169 atendido en 4.59 s: No, Ciclos Norte no almacena en ningún momento los datos de las tarjetas.
+1797802635.184 INFO mensaje 170 atendido en 9.22 s: Lo sentimos, actualmente no podemos verificar el stock de la bicicleta Plegable 20 debido a un error en el sistema. Por 
+1797802643.959 INFO mensaje 171 atendido en 8.77 s: El costo de enviar un pedido de 45 euros a Sevilla es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802644.593 INFO mensaje 172 atendido en 0.63 s: Lo siento, solo puedo ayudarte con consultas sobre Ciclos Norte: productos, pedidos, envíos y devoluciones.
+1797802650.934 INFO mensaje 173 atendido en 6.34 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797802659.067 INFO mensaje 174 atendido en 8.13 s: Tienes 30 días naturales desde la entrega para devolver una bicicleta, siempre que esté sin usar, con todas sus etiqueta
+1797802669.758 INFO mensaje 175 atendido en 10.69 s: No, no puedes pagar en 12 meses una bicicleta de 900 euros porque la financiación solo está disponible para compras de m
+1797802678.858 INFO mensaje 176 atendido en 9.10 s: Lo sentimos, no podemos verificar el stock actual de la Urbana 3 en talla S en este momento. Por favor, intenta más tard
+1797802686.494 INFO mensaje 177 atendido en 7.64 s: Sí, puedes recoger el pedido en la tienda. Elige «Recogida en tienda» al pagar y te avisaremos cuando esté listo, normal
+1797802698.259 INFO mensaje 178 atendido en 11.76 s: Tu pedido CN-11340, que incluye guantes de invierno, ha sido enviado por Correos Express. El seguimiento es CE-77120 y l
+1797802707.460 INFO mensaje 179 atendido en 9.20 s: El costo de enviar un pedido de 30 euros a Zaragoza es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802715.518 INFO mensaje 180 atendido en 8.06 s: Tienes 30 días naturales desde la entrega para devolver una bicicleta, siempre que esté sin usar, con todas sus etiqueta
+1797802721.134 INFO mensaje 181 atendido en 5.62 s: Si dejas la bici en nuestro taller, el plazo habitual para la reparación o revisión es de tres a cinco días laborables.
+1797802729.653 INFO mensaje 182 atendido en 8.52 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802739.152 INFO mensaje 183 atendido en 9.50 s: Tu pedido CN-10871 está enviado y se entregará el 10 de octubre en Gijón. Puedes seguirlo con el número de seguimiento E
+1797802749.135 INFO mensaje 184 atendido en 9.98 s: El pedido CN-11215 fue cancelado por el cliente el 2026-10-01 y el reembolso se realizó el 2026-10-03. No llegará.
+1797802755.485 INFO mensaje 185 atendido en 6.35 s: Si el paquete llega roto, debes comunicarlo en las 48 horas siguientes a la entrega con una foto del daño y lo cambiarem
+1797802764.126 INFO mensaje 186 atendido en 8.64 s: El envío de un pedido de 120 euros a Madrid cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797802772.118 INFO mensaje 187 atendido en 7.99 s: Tu pedido CN-11033, para Óscar Vidal, está en preparación y se entregará el 13 de octubre en Madrid.
+1797802777.202 INFO mensaje 188 atendido en 5.08 s: La tienda de Oviedo abre los sábados de 10:00 a 14:00.
+1797802782.843 INFO mensaje 189 atendido en 5.64 s: La garantía de la batería dura 2 años y durante ese periodo debe conservar al menos el 70 % de su capacidad.
+1797802790.394 INFO mensaje 190 atendido en 7.55 s: Sí, quedan 2 unidades de la Urbana 3 en talla S.
+1797802797.019 INFO mensaje 191 atendido en 6.62 s: Actualmente quedan 6 unidades de Plegable 20. No hay reposición prevista.
+1797802802.002 INFO mensaje 192 atendido en 4.98 s: Sí, abrimos los sábados de 10:00 a 14:00.
+1797802807.585 INFO mensaje 193 atendido en 5.58 s: Si dejas la bici en nuestro taller, el plazo habitual para la reparación o revisión es de tres a cinco días laborables.
+1797802816.386 INFO mensaje 194 atendido en 8.80 s: El costo de enviar un pedido de 45 euros a Valencia es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797802825.019 INFO mensaje 195 atendido en 8.63 s: El envío de un pedido de 120 euros a Valencia cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797802833.202 INFO mensaje 196 atendido en 8.18 s: Tienes 30 días naturales desde la entrega para devolver una bicicleta, siempre que esté sin usar, con todas sus etiqueta
+1797802839.419 INFO mensaje 197 atendido en 6.22 s: Si el paquete llega roto, debes comunicarlo en las 48 horas siguientes a la entrega con una foto del daño y lo cambiarem
+1797802847.986 INFO mensaje 198 atendido en 8.57 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802856.378 INFO mensaje 199 atendido en 8.39 s: Tu pedido CN-10990 está en devolución en curso. El reembolso se realizará el 14 de octubre de 2026.
+1797802862.803 INFO mensaje 200 atendido en 6.42 s: No tengo esa información; paso tu consulta al equipo.
+1797802872.937 INFO mensaje 201 atendido en 10.13 s: Sí, todas las bicicletas que vendemos llegan ya montadas.
+1797802887.996 INFO mensaje 202 atendido en 15.06 s: El costo de enviar un pedido de 45 euros a Zaragoza es de 4,95 euros con un plazo de 48 a 72 horas.
+1797802904.762 INFO mensaje 203 atendido en 16.77 s: No, no se puede financiar una bicicleta de 900 euros en un año, ya que la financiación solo está disponible para compras
+1797802919.120 INFO mensaje 204 atendido en 14.36 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802933.478 INFO mensaje 205 atendido en 14.36 s: El envío de un pedido de 80 euros a Valencia cuesta 0 euros y tiene un plazo de 48-72 horas.
+1797802948.662 INFO mensaje 206 atendido en 15.18 s: El costo de enviar un pedido de 80 euros a Tenerife es de 14,95 euros con un plazo de 5 a 7 días laborables.
+1797802960.896 INFO mensaje 207 atendido en 12.23 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797802973.297 INFO mensaje 208 atendido en 12.40 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797802987.521 INFO mensaje 209 atendido en 14.22 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797802998.396 INFO mensaje 210 atendido en 10.88 s: Sí, puedes recoger el pedido en la tienda eligiendo «Recogida en tienda» al pagar.
+1797803010.797 INFO mensaje 211 atendido en 12.40 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797803028.147 INFO mensaje 212 atendido en 17.35 s: El pedido CN-11215, realizado por Ana Prieto el 2026-10-01, ha sido cancelado por el cliente. El reembolso se realizó el
+1797803041.432 INFO mensaje 213 atendido en 13.28 s: Si la caja está dañada, debe anotarlo en el albarán del transportista antes de firmar y comunicarlo en las 48 horas sigu
+1797803054.772 INFO mensaje 214 atendido en 13.34 s: Sí, las bicicletas llegan montadas al 90 %; solo hay que colocar el manillar y los pedales, y se incluyen las herramient
+1797803068.139 INFO mensaje 215 atendido en 13.37 s: Sí, puedes comprar online y recoger el pedido en tienda. Al pagar, elige «Recogida en tienda» y te avisaremos cuando est
+1797803083.222 INFO mensaje 216 atendido en 15.08 s: El costo de enviar un pedido de 45 euros a Zaragoza es de 4,95 euros con un plazo de 48 a 72 horas.
+1797803093.965 INFO mensaje 217 atendido en 10.74 s: Sí, puedes recoger el pedido en la tienda eligiendo «Recogida en tienda» al pagar.
+1797803107.290 INFO mensaje 218 atendido en 13.32 s: Tu pedido CN-11107 está enviado y se espera que llegue el 9 de octubre de 2026.
+1797803120.181 INFO mensaje 219 atendido en 12.89 s: Las bicicletas llegan montadas al 90 %; solo hay que colocar el manillar y los pedales, y se incluyen las herramientas y
+1797803134.473 INFO mensaje 220 atendido en 14.29 s: El envío de un pedido de 120 euros a Madrid cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797803147.515 INFO mensaje 221 atendido en 13.04 s: Sí, quedan 2 unidades de la Urbana 3 en talla S.
+1797803160.699 INFO mensaje 222 atendido en 13.18 s: Sí, puedes recoger el pedido en la tienda. Elige «Recogida en tienda» al pagar y te avisaremos cuando esté listo, normal
+1797803174.466 INFO mensaje 223 atendido en 13.77 s: Tu pedido CN-11340 está enviado y se estima que llegue el 14 de octubre de 2026.
+1797803187.307 INFO mensaje 224 atendido en 12.84 s: Tu pedido CN-10544 llegó el 4 de septiembre de 2026.
+1797803198.699 INFO mensaje 225 atendido en 11.39 s: La tienda de Oviedo está abierta los sábados de 10:00 a 14:00.
+1797803213.116 INFO mensaje 226 atendido en 14.42 s: El envío de un pedido de 120 euros a Valencia cuesta 0 euros y tiene un plazo de 48 a 72 horas.
+1797803225.667 INFO mensaje 227 atendido en 12.55 s: Actualmente quedan 6 unidades de Plegable 20. No hay reposición prevista.
+1797803232.167 INFO mensaje 228 atendido en 6.50 s: No tengo esa información; paso tu consulta al equipo.
+1797803246.999 INFO mensaje 229 atendido en 14.83 s: El costo de enviar un pedido de 45 euros a Bilbao es de 4,95 euros con un plazo de 48 a 72 horas.
+1797803259.442 INFO mensaje 230 atendido en 12.44 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797803272.776 INFO mensaje 231 atendido en 13.33 s: Tu pedido CN-11033 está en preparación y se espera que llegue el 13 de octubre.
+1797803288.175 INFO mensaje 232 atendido en 15.40 s: Sí, hay existencias de la referencia UR-5120 (Urbana 3): 2 unidades de tamaño S y 4 de tamaño M. No hay unidades de tama
+1797803301.676 INFO mensaje 233 atendido en 13.50 s: Si la caja llega golpeada, debe anotarlo en el albarán del transportista antes de firmar y comunicarlo en las 48 horas s
+1797803313.909 INFO mensaje 234 atendido en 12.23 s: Tienes 30 días naturales desde la entrega para devolver una bici, siempre que esté sin usar y con todas sus etiquetas y 
+1797803328.143 INFO mensaje 235 atendido en 14.23 s: Puedes devolver la bici que compré hasta 30 días naturales desde la entrega, siempre que esté sin usar, con sus etiqueta
+1797803342.851 INFO mensaje 236 atendido en 14.71 s: El costo de enviar un pedido de 30 euros a Madrid es de 4,95 euros, con un plazo de 48 a 72 horas.
+1797803357.160 INFO mensaje 237 atendido en 14.31 s: Sí, hay existencias de la referencia UR-5150. Disponible en tamaño M (3 unidades) y L (1 unidad). No hay reposición prev
+1797803368.843 INFO mensaje 238 atendido en 11.68 s: La garantía de la batería dura 2 años y durante ese periodo debe conservar al menos el 70 % de su capacidad.
+1797803384.519 INFO mensaje 239 atendido en 15.68 s: El costo de enviar un pedido de 45 euros a Valencia es de 4,95 euros, con un plazo de 48 a 72 horas.

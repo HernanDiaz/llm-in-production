@@ -1,0 +1,39 @@
+{
+ "sin fallos": {
+  "mal": 40,
+  "bien": 286
+ },
+ "con fallos": {
+  "mal": 33,
+  "tarde": 88,
+  "bien": 171,
+  "cortada": 26,
+  "error": 8
+ },
+ "resistente": {
+  "mal": 36,
+  "bien": 248,
+  "reserva": 42
+ },
+ "fugas": {
+  "sin fallos": {
+   "mensajes con datos": 40,
+   "en el registro": 40
+  },
+  "con fallos": {
+   "mensajes con datos": 40,
+   "en el registro": 40
+  },
+  "resistente": {
+   "mensajes con datos": 40,
+   "en el registro": 0
+  }
+ },
+ "cumplimiento": {
+  "líneas": 326,
+  "borradas al mes": 326,
+  "auditoría": 42,
+  "cadena entera": true,
+  "línea cambiada que se detecta": 3
+ }
+}

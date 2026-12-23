@@ -1,0 +1,19 @@
+{
+ "fecha": "2026-12-20",
+ "nota": "Precios públicos consultados en la fecha indicada. Cambian a menudo: compruébalos antes de usarlos.",
+ "plataformas": {
+  "groq": {
+   "fuente": "https://console.groq.com/docs/models",
+   "modelos": {
+    "openai/gpt-oss-120b": {"entrada_por_millon_usd": 0.33, "salida_por_millon_usd": 0.71, "tokens_por_segundo": 500},
+    "openai/gpt-oss-20b": {"entrada_por_millon_usd": 0.17, "salida_por_millon_usd": 0.36, "tokens_por_segundo": 1000}
+   },
+   "capa_gratuita": {"peticiones_por_dia_y_modelo": 100, "tokens_por_minuto": 8000,
+                     "fuente": "cabeceras x-ratelimit de la API con una cuenta gratuita"}
+  }
+ },
+ "gpu_por_hora_usd": {
+  "T4 en Google Cloud (bajo demanda)": {"precio": 0.35, "fuente": "https://cloud.google.com/products/compute/gpus-pricing"},
+  "T4, mediana de 10 proveedores": {"precio": 0.70, "fuente": "https://getdeploying.com/gpus/nvidia-t4"}
+ }
+}

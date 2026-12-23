@@ -1,0 +1,163 @@
+[
+ {
+  "consulta": "¿En cuántos días me devuelven el dinero si devuelvo algo?",
+  "claves": [
+   "14 días"
+  ]
+ },
+ {
+  "consulta": "Si compro algo rebajado, ¿lo puedo devolver igual?",
+  "claves": [
+   "mismas condiciones"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta la revisión más barata del taller?",
+  "claves": [
+   "35"
+  ]
+ },
+ {
+  "consulta": "¿Se puede pagar con Bizum?",
+  "claves": [
+   "bizum"
+  ]
+ },
+ {
+  "consulta": "¿Durante cuánto tiempo vale una tarjeta regalo?",
+  "claves": [
+   "un año",
+   "1 año"
+  ]
+ },
+ {
+  "consulta": "¿Puedo usar dos cupones en el mismo pedido?",
+  "claves": [
+   "un cupón",
+   "un solo cupón"
+  ]
+ },
+ {
+  "consulta": "¿De qué importes hay tarjetas regalo?",
+  "claves": [
+   "100"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta alquilar una bici un día?",
+  "claves": [
+   "20"
+  ]
+ },
+ {
+  "consulta": "¿El alquiler de bicis incluye candado?",
+  "claves": [
+   "candado"
+  ]
+ },
+ {
+  "consulta": "¿Hasta qué hora abrís entre semana?",
+  "claves": [
+   "20:00"
+  ]
+ },
+ {
+  "consulta": "¿A qué teléfono puedo llamar?",
+  "claves": [
+   "985"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos kilómetros hace una bici eléctrica con una carga?",
+  "claves": [
+   "120"
+  ]
+ },
+ {
+  "consulta": "¿Cuántas horas tarda en cargarse la batería?",
+  "claves": [
+   "4 y 6",
+   "4-6"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis algo para un niño de 2 años?",
+  "claves": [
+   "sin pedales"
+  ]
+ },
+ {
+  "consulta": "¿Puedo probar una bici eléctrica en la tienda?",
+  "claves": [
+   "cita"
+  ]
+ },
+ {
+  "consulta": "¿La garantía cubre las pastillas de freno gastadas?",
+  "claves": [
+   "desgaste"
+  ]
+ },
+ {
+  "consulta": "¿Cómo descargo la factura de mi compra?",
+  "claves": [
+   "mis pedidos"
+  ]
+ },
+ {
+  "consulta": "Me ha llegado un producto defectuoso, ¿qué hago?",
+  "claves": [
+   "48 horas"
+  ]
+ },
+ {
+  "consulta": "¿Cómo hago para devolver un producto?",
+  "claves": [
+   "mis pedidos"
+  ]
+ },
+ {
+  "consulta": "Si cambio un producto por otra talla, ¿pago el segundo envío?",
+  "claves": [
+   "gratis",
+   "gratuito"
+  ]
+ },
+ {
+  "consulta": "¿En cuántos meses puedo financiar una compra de 500 euros?",
+  "claves": [
+   "12"
+  ]
+ },
+ {
+  "consulta": "¿A partir de qué importe no se pagan gastos de envío?",
+  "claves": [
+   "50"
+  ]
+ },
+ {
+  "consulta": "¿Me avisáis cuando vuelva a haber un producto agotado?",
+  "claves": [
+   "avisarme"
+  ]
+ },
+ {
+  "consulta": "¿Hacéis envíos a Francia?",
+  "claves": [
+   "presupuesto"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tarda en llegar un pedido a Mallorca?",
+  "claves": [
+   "3-5",
+   "3 y 5"
+  ]
+ },
+ {
+  "consulta": "¿Qué incluye la caja de la bici para montarla?",
+  "claves": [
+   "herramientas"
+  ]
+ }
+]

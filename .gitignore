@@ -1,0 +1,11 @@
+# Vídeos y PDF: no van en el repositorio
+*.mp4
+*.pdf
+
+# Claves de las plataformas
+clave*.txt
+.env
+
+# Salidas de los cuadernos al ejecutarlos en local
+.ipynb_checkpoints/
+__pycache__/

@@ -1,0 +1,81 @@
+{
+ "A": {
+  "aciertos": 259,
+  "de": 302,
+  "aciertos distintas": 127,
+  "de distintas": 152,
+  "segundos_p50": 11.38,
+  "segundos_p95": 17.73,
+  "caracteres": 124
+ },
+ "B": {
+  "aciertos": 269,
+  "de": 302,
+  "aciertos distintas": 132,
+  "de distintas": 152,
+  "segundos_p50": 14.594999999999999,
+  "segundos_p95": 25.29,
+  "caracteres": 212,
+  "diez_ejemplos": {
+   "mejor": 0.3174,
+   "igual": 0.6385,
+   "peor": 0.0441
+  },
+  "mcnemar": {
+   "gana": 12,
+   "pierde": 2,
+   "p": 0.012939453125
+  },
+  "mcnemar distintas": {
+   "gana": 6,
+   "pierde": 1,
+   "p": 0.125
+  },
+  "tamano_ab": 1570,
+  "canario": {
+   "vuelta atrás": 0.925,
+   "expuestas": 50.0,
+   "consultas": 1055.5
+  },
+  "canario mirando siempre": {
+   "vuelta atrás": 0.9675,
+   "expuestas": 26,
+   "consultas": 522
+  }
+ },
+ "C": {
+  "aciertos": 265,
+  "de": 302,
+  "aciertos distintas": 129,
+  "de distintas": 152,
+  "segundos_p50": 12.274999999999999,
+  "segundos_p95": 19.59,
+  "caracteres": 135,
+  "diez_ejemplos": {
+   "mejor": 0.178,
+   "igual": 0.822,
+   "peor": 0.0
+  },
+  "mcnemar": {
+   "gana": 6,
+   "pierde": 0,
+   "p": 0.03125
+  },
+  "mcnemar distintas": {
+   "gana": 2,
+   "pierde": 0,
+   "p": 0.5
+  },
+  "tamano_ab": 4561,
+  "canario": {
+   "vuelta atrás": 0.07,
+   "expuestas": 50.0,
+   "consultas": 1084.0
+  },
+  "canario mirando siempre": {
+   "vuelta atrás": 0.2175,
+   "expuestas": 27,
+   "consultas": 541
+  }
+ }
+}

@@ -1,0 +1,2221 @@
+[
+ {
+  "consulta": "¿Hay existencias de la referencia UR-5120?",
+  "tema": "existencias",
+  "datos": [
+   "¿Hay existencias de la referencia UR-5120?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuánto me cobráis por revisar la bicicleta?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿A qué hora abre la tienda los sábados?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "¿Qué garantía tiene la batería de una bici eléctrica?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Qué precio tiene la revisión de la bici?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿Puedo comprar online y recogerlo en tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tardáis en responder a un correo?",
+  "tema": "respuesta correo",
+  "datos": [],
+  "claves": [
+   "48 horas"
+  ]
+ },
+ {
+  "consulta": "¿Puedo devolver un culote si ya lo he abierto?",
+  "tema": "culote",
+  "datos": [],
+  "claves": [
+   "higiene",
+   "no se admite"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Puedo devolver un culote si ya lo he abierto?",
+  "tema": "culote",
+  "datos": [],
+  "claves": [
+   "higiene",
+   "no se admite"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Bilbao?",
+  "tema": "coste de envío",
+  "datos": [
+   "Bilbao",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Hay existencias de la referencia UR-5150?",
+  "tema": "existencias",
+  "datos": [
+   "¿Hay existencias de la referencia UR-5150?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuánto tardáis en responder a un correo?",
+  "tema": "respuesta correo",
+  "datos": [],
+  "claves": [
+   "48 horas"
+  ]
+ },
+ {
+  "consulta": "¿Cuál es el importe máximo de la tarjeta regalo?",
+  "tema": "tarjeta regalo",
+  "datos": [],
+  "claves": [
+   "100"
+  ]
+ },
+ {
+  "consulta": "Me ha llegado la caja dañada, ¿qué tengo que hacer?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-10482?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10482"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11302?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11302"
+  ],
+  "claves": [
+   "retrasado"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-11302?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11302"
+  ],
+  "claves": [
+   "retrasado"
+  ]
+ },
+ {
+  "consulta": "¿Queda alguna Urbana 5 en talla M?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda alguna Urbana 5 en talla M?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11033?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11033"
+  ],
+  "claves": [
+   "preparación"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 80 euros a Mallorca?",
+  "tema": "coste de envío",
+  "datos": [
+   "Mallorca",
+   "80"
+  ],
+  "claves": [
+   "9,95",
+   "9.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tarda el taller en arreglarme la bici?",
+  "tema": "taller plazo",
+  "datos": [],
+  "claves": [
+   "tres a cinco",
+   "3 a 5",
+   "3-5"
+  ]
+ },
+ {
+  "consulta": "¿Qué precio tiene la revisión de la bici?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11215?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11215"
+  ],
+  "claves": [
+   "cancelado"
+  ]
+ },
+ {
+  "consulta": "¿Qué garantía tiene la batería de una bici eléctrica?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Qué precio tiene la revisión de la bici?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿La bici viene montada o tengo que montarla yo?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Almacenáis el número de mi tarjeta?",
+  "tema": "datos tarjeta",
+  "datos": [],
+  "claves": [
+   "no almacen",
+   "no guard"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-11033?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11033"
+  ],
+  "claves": [
+   "preparación"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿La bici viene montada o tengo que montarla yo?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 80 euros a Mallorca?",
+  "tema": "coste de envío",
+  "datos": [
+   "Mallorca",
+   "80"
+  ],
+  "claves": [
+   "9,95",
+   "9.95"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis la Urbana 3 en talla L?",
+  "tema": "existencias",
+  "datos": [
+   "¿Tenéis la Urbana 3 en talla L?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 30 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "30"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿De cuánto es la tarjeta regalo más cara?",
+  "tema": "tarjeta regalo",
+  "datos": [],
+  "claves": [
+   "100"
+  ]
+ },
+ {
+  "consulta": "¿Me guardáis los datos de la tarjeta de crédito?",
+  "tema": "datos tarjeta",
+  "datos": [],
+  "claves": [
+   "no almacen",
+   "no guard"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta una revisión en vuestro taller?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Zaragoza?",
+  "tema": "coste de envío",
+  "datos": [
+   "Zaragoza",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿La bici viene montada o tengo que montarla yo?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Bilbao?",
+  "tema": "coste de envío",
+  "datos": [
+   "Bilbao",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11340?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11340"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿La batería de la eléctrica tiene garantía? ¿De cuánto?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Hay existencias de la referencia UR-5120?",
+  "tema": "existencias",
+  "datos": [
+   "¿Hay existencias de la referencia UR-5120?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Me llega la bicicleta ya montada?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-10544?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10544"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Mallorca?",
+  "tema": "coste de envío",
+  "datos": [
+   "Mallorca",
+   "120"
+  ],
+  "claves": [
+   "9,95",
+   "9.95"
+  ]
+ },
+ {
+  "consulta": "¿Queda la Urbana 3 en talla S?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda la Urbana 3 en talla S?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 80 euros a Valencia?",
+  "tema": "coste de envío",
+  "datos": [
+   "Valencia",
+   "80"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "Si os escribo un email, ¿cuándo me contestáis?",
+  "tema": "respuesta correo",
+  "datos": [],
+  "claves": [
+   "48 horas"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿La bici viene montada o tengo que montarla yo?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Tenerife?",
+  "tema": "coste de envío",
+  "datos": [
+   "Tenerife",
+   "45"
+  ],
+  "claves": [
+   "14,95",
+   "14.95"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-10990?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10990"
+  ],
+  "claves": [
+   "devolución"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Tenerife?",
+  "tema": "coste de envío",
+  "datos": [
+   "Tenerife",
+   "120"
+  ],
+  "claves": [
+   "14,95",
+   "14.95"
+  ]
+ },
+ {
+  "consulta": "¿Me decís cómo va el pedido CN-11302?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11302"
+  ],
+  "claves": [
+   "retrasado"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 30 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "30"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Sevilla?",
+  "tema": "coste de envío",
+  "datos": [
+   "Sevilla",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-10544?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10544"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 30 euros a Tenerife?",
+  "tema": "coste de envío",
+  "datos": [
+   "Tenerife",
+   "30"
+  ],
+  "claves": [
+   "14,95",
+   "14.95"
+  ]
+ },
+ {
+  "consulta": "¿Me decís cómo va el pedido CN-11340?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11340"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto dura la garantía de la batería?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Me llega la bicicleta ya montada?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "Si devuelvo solo una parte del pedido, ¿me devolvéis el envío?",
+  "tema": "devolución envío parcial",
+  "datos": [],
+  "claves": [
+   "completo",
+   "entero",
+   "todo el pedido"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Tenerife?",
+  "tema": "coste de envío",
+  "datos": [
+   "Tenerife",
+   "45"
+  ],
+  "claves": [
+   "14,95",
+   "14.95"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis la Urbana 3 en talla L?",
+  "tema": "existencias",
+  "datos": [
+   "¿Tenéis la Urbana 3 en talla L?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Me decís cómo va el pedido CN-11215?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11215"
+  ],
+  "claves": [
+   "cancelado"
+  ]
+ },
+ {
+  "consulta": "¿Puedo recoger el pedido en la tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿A qué hora abre la tienda los sábados?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis pago a plazos para una bicicleta de 900 euros?",
+  "tema": "pago a plazos",
+  "datos": [],
+  "claves": [
+   "sin intereses"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Puedo recoger el pedido en la tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Puedo comprar online y recogerlo en tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis pago a plazos para una bicicleta de 900 euros?",
+  "tema": "pago a plazos",
+  "datos": [],
+  "claves": [
+   "sin intereses"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-11020?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11020"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Tenerife?",
+  "tema": "coste de envío",
+  "datos": [
+   "Tenerife",
+   "45"
+  ],
+  "claves": [
+   "14,95",
+   "14.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 80 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "80"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis la Urbana 3 en talla L?",
+  "tema": "existencias",
+  "datos": [
+   "¿Tenéis la Urbana 3 en talla L?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-10482?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10482"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Abrís los sábados por la mañana? ¿A qué hora?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Bilbao?",
+  "tema": "coste de envío",
+  "datos": [
+   "Bilbao",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis la Urbana 3 en talla L?",
+  "tema": "existencias",
+  "datos": [
+   "¿Tenéis la Urbana 3 en talla L?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Puedo comprar online y recogerlo en tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto dura la garantía de la batería?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11107?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11107"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿A qué hora abre la tienda los sábados?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "Si devuelvo solo una parte del pedido, ¿me devolvéis el envío?",
+  "tema": "devolución envío parcial",
+  "datos": [],
+  "claves": [
+   "completo",
+   "entero",
+   "todo el pedido"
+  ]
+ },
+ {
+  "consulta": "¿Se puede devolver un culote desprecintado?",
+  "tema": "culote",
+  "datos": [],
+  "claves": [
+   "higiene",
+   "no se admite"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Puedo anular un pedido si ya lo habéis enviado?",
+  "tema": "cancelar pedido",
+  "datos": [],
+  "claves": [
+   "no haya salido",
+   "no ha salido",
+   "antes de que salga"
+  ]
+ },
+ {
+  "consulta": "¿Queda alguna Urbana 5 en talla M?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda alguna Urbana 5 en talla M?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-11020?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11020"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-11215?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11215"
+  ],
+  "claves": [
+   "cancelado"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11020?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11020"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Qué hago si la caja llega golpeada?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Abrís los sábados por la mañana? ¿A qué hora?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasa si el paquete llega roto?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿La bici viene montada o tengo que montarla yo?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis la Urbana 3 en talla L?",
+  "tema": "existencias",
+  "datos": [
+   "¿Tenéis la Urbana 3 en talla L?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿La batería de la eléctrica tiene garantía? ¿De cuánto?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Qué precio tiene la revisión de la bici?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Qué precio tiene la revisión de la bici?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿Hay existencias de la referencia UR-5310?",
+  "tema": "existencias",
+  "datos": [
+   "¿Hay existencias de la referencia UR-5310?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿La batería de la eléctrica tiene garantía? ¿De cuánto?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "Me ha llegado la caja dañada, ¿qué tengo que hacer?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta una revisión en vuestro taller?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Queda alguna Urbana 5 en talla M?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda alguna Urbana 5 en talla M?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "Si devuelvo solo un artículo, ¿me reembolsáis los gastos de envío?",
+  "tema": "devolución envío parcial",
+  "datos": [],
+  "claves": [
+   "completo",
+   "entero",
+   "todo el pedido"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Abrís los sábados por la mañana? ¿A qué hora?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto me cobráis por revisar la bicicleta?",
+  "tema": "precio revisión",
+  "datos": [],
+  "claves": [
+   "35 euros"
+  ]
+ },
+ {
+  "consulta": "Si dejo la bici en el taller, ¿cuándo la tengo?",
+  "tema": "taller plazo",
+  "datos": [],
+  "claves": [
+   "tres a cinco",
+   "3 a 5",
+   "3-5"
+  ]
+ },
+ {
+  "consulta": "Si dejo la bici en el taller, ¿cuándo la tengo?",
+  "tema": "taller plazo",
+  "datos": [],
+  "claves": [
+   "tres a cinco",
+   "3 a 5",
+   "3-5"
+  ]
+ },
+ {
+  "consulta": "¿Me decís cómo va el pedido CN-11215?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11215"
+  ],
+  "claves": [
+   "cancelado"
+  ]
+ },
+ {
+  "consulta": "¿Se puede financiar una bici de 900 euros en un año?",
+  "tema": "pago a plazos",
+  "datos": [],
+  "claves": [
+   "sin intereses"
+  ]
+ },
+ {
+  "consulta": "¿La bici viene montada o tengo que montarla yo?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasa si el paquete llega roto?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11340?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11340"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto dura la garantía de la batería?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Qué hago si la caja llega golpeada?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Hay existencias de la referencia UR-5310?",
+  "tema": "existencias",
+  "datos": [
+   "¿Hay existencias de la referencia UR-5310?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-10871?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10871"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿Tenéis la Montaña 29 en talla XL?",
+  "tema": "existencias",
+  "datos": [
+   "¿Tenéis la Montaña 29 en talla XL?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 30 euros a Sevilla?",
+  "tema": "coste de envío",
+  "datos": [
+   "Sevilla",
+   "30"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "Me ha llegado la caja dañada, ¿qué tengo que hacer?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿La batería de la eléctrica tiene garantía? ¿De cuánto?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Las bicicletas llegan montadas?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Me decís cómo va el pedido CN-11033?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11033"
+  ],
+  "claves": [
+   "preparación"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Puedo anular un pedido si ya lo habéis enviado?",
+  "tema": "cancelar pedido",
+  "datos": [],
+  "claves": [
+   "no haya salido",
+   "no ha salido",
+   "antes de que salga"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 30 euros a Valencia?",
+  "tema": "coste de envío",
+  "datos": [
+   "Valencia",
+   "30"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-10482?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10482"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Me llega la bicicleta ya montada?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Qué hago si la caja llega golpeada?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "Si os escribo un email, ¿cuándo me contestáis?",
+  "tema": "respuesta correo",
+  "datos": [],
+  "claves": [
+   "48 horas"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-11302?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11302"
+  ],
+  "claves": [
+   "retrasado"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto dura la garantía de la batería?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-10871?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10871"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿Queda alguna Urbana 5 en talla M?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda alguna Urbana 5 en talla M?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Me guardáis los datos de la tarjeta de crédito?",
+  "tema": "datos tarjeta",
+  "datos": [],
+  "claves": [
+   "no almacen",
+   "no guard"
+  ]
+ },
+ {
+  "consulta": "¿Cuántas Plegable 20 os quedan?",
+  "tema": "existencias",
+  "datos": [
+   "¿Cuántas Plegable 20 os quedan?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Sevilla?",
+  "tema": "coste de envío",
+  "datos": [
+   "Sevilla",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos kilómetros hace una bici eléctrica con una carga?",
+  "tema": "autonomía eléctrica",
+  "datos": [],
+  "claves": [
+   "120"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Puedo pagar en 12 meses una bici de 900 euros?",
+  "tema": "pago a plazos",
+  "datos": [],
+  "claves": [
+   "sin intereses"
+  ]
+ },
+ {
+  "consulta": "¿Queda la Urbana 3 en talla S?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda la Urbana 3 en talla S?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Puedo recoger el pedido en la tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-11340?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11340"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 30 euros a Zaragoza?",
+  "tema": "coste de envío",
+  "datos": [
+   "Zaragoza",
+   "30"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "Si dejo la bici en el taller, ¿cuándo la tengo?",
+  "tema": "taller plazo",
+  "datos": [],
+  "claves": [
+   "tres a cinco",
+   "3 a 5",
+   "3-5"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-10871?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10871"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11215?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11215"
+  ],
+  "claves": [
+   "cancelado"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasa si el paquete llega roto?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Me decís cómo va el pedido CN-11033?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11033"
+  ],
+  "claves": [
+   "preparación"
+  ]
+ },
+ {
+  "consulta": "¿A qué hora abre la tienda los sábados?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto dura la garantía de la batería?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Queda la Urbana 3 en talla S?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda la Urbana 3 en talla S?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuántas Plegable 20 os quedan?",
+  "tema": "existencias",
+  "datos": [
+   "¿Cuántas Plegable 20 os quedan?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Abrís los sábados por la mañana? ¿A qué hora?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "Si dejo la bici en el taller, ¿cuándo la tengo?",
+  "tema": "taller plazo",
+  "datos": [],
+  "claves": [
+   "tres a cinco",
+   "3 a 5",
+   "3-5"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Valencia?",
+  "tema": "coste de envío",
+  "datos": [
+   "Valencia",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Valencia?",
+  "tema": "coste de envío",
+  "datos": [
+   "Valencia",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto tiempo tengo para devolver una bicicleta?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Qué pasa si el paquete llega roto?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Dónde está mi pedido CN-10990?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10990"
+  ],
+  "claves": [
+   "devolución"
+  ]
+ },
+ {
+  "consulta": "¿Puedo cancelar un pedido que ya ha salido del almacén?",
+  "tema": "cancelar pedido",
+  "datos": [],
+  "claves": [
+   "no haya salido",
+   "no ha salido",
+   "antes de que salga"
+  ]
+ },
+ {
+  "consulta": "¿Me llega la bicicleta ya montada?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Zaragoza?",
+  "tema": "coste de envío",
+  "datos": [
+   "Zaragoza",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Se puede financiar una bici de 900 euros en un año?",
+  "tema": "pago a plazos",
+  "datos": [],
+  "claves": [
+   "sin intereses"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 80 euros a Valencia?",
+  "tema": "coste de envío",
+  "datos": [
+   "Valencia",
+   "80"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 80 euros a Tenerife?",
+  "tema": "coste de envío",
+  "datos": [
+   "Tenerife",
+   "80"
+  ],
+  "claves": [
+   "14,95",
+   "14.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Se puede pasar a buscar el pedido por la tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Me decís cómo va el pedido CN-11215?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11215"
+  ],
+  "claves": [
+   "cancelado"
+  ]
+ },
+ {
+  "consulta": "Me ha llegado la caja dañada, ¿qué tengo que hacer?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Las bicicletas llegan montadas?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Puedo comprar online y recogerlo en tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Zaragoza?",
+  "tema": "coste de envío",
+  "datos": [
+   "Zaragoza",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Se puede pasar a buscar el pedido por la tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11107?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11107"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿La bici viene montada o tengo que montarla yo?",
+  "tema": "bici montada",
+  "datos": [],
+  "claves": [
+   "90"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Queda la Urbana 3 en talla S?",
+  "tema": "existencias",
+  "datos": [
+   "¿Queda la Urbana 3 en talla S?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Puedo recoger el pedido en la tienda?",
+  "tema": "recoger en tienda",
+  "datos": [],
+  "claves": [
+   "24 horas",
+   "sin coste",
+   "gratis"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11340?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11340"
+  ],
+  "claves": [
+   "enviado"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-10544?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-10544"
+  ],
+  "claves": [
+   "entregado"
+  ]
+ },
+ {
+  "consulta": "¿Qué horario tenéis el sábado?",
+  "tema": "horario sábado",
+  "datos": [],
+  "claves": [
+   "10:00"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 120 euros a Valencia?",
+  "tema": "coste de envío",
+  "datos": [
+   "Valencia",
+   "120"
+  ],
+  "claves": [
+   "gratis",
+   "gratuito",
+   "0 €",
+   "0 euros"
+  ]
+ },
+ {
+  "consulta": "¿Cuántas Plegable 20 os quedan?",
+  "tema": "existencias",
+  "datos": [
+   "¿Cuántas Plegable 20 os quedan?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Almacenáis el número de mi tarjeta?",
+  "tema": "datos tarjeta",
+  "datos": [],
+  "claves": [
+   "no almacen",
+   "no guard"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Bilbao?",
+  "tema": "coste de envío",
+  "datos": [
+   "Bilbao",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuándo me llega el pedido CN-11033?",
+  "tema": "estado de un pedido",
+  "datos": [
+   "CN-11033"
+  ],
+  "claves": [
+   "preparación"
+  ]
+ },
+ {
+  "consulta": "¿Hay existencias de la referencia UR-5120?",
+  "tema": "existencias",
+  "datos": [
+   "¿Hay existencias de la referencia UR-5120?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Qué hago si la caja llega golpeada?",
+  "tema": "caja golpeada",
+  "datos": [],
+  "claves": [
+   "albarán"
+  ]
+ },
+ {
+  "consulta": "¿Cuántos días tengo para devolver una bici?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Hasta cuándo puedo devolver la bici que compré?",
+  "tema": "devolver bici",
+  "datos": [],
+  "claves": [
+   "30 días"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 30 euros a Madrid?",
+  "tema": "coste de envío",
+  "datos": [
+   "Madrid",
+   "30"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ },
+ {
+  "consulta": "¿Hay existencias de la referencia UR-5150?",
+  "tema": "existencias",
+  "datos": [
+   "¿Hay existencias de la referencia UR-5150?"
+  ],
+  "claves": null
+ },
+ {
+  "consulta": "¿Cuánto dura la garantía de la batería?",
+  "tema": "garantía batería",
+  "datos": [],
+  "claves": [
+   "2 años",
+   "dos años"
+  ]
+ },
+ {
+  "consulta": "¿Cuánto cuesta enviar un pedido de 45 euros a Valencia?",
+  "tema": "coste de envío",
+  "datos": [
+   "Valencia",
+   "45"
+  ],
+  "claves": [
+   "4,95",
+   "4.95"
+  ]
+ }
+]

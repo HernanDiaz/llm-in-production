@@ -1,0 +1,93 @@
+<!-- Encabezado en HTML: GitHub Pages no interpreta Markdown dentro de un <div>, y así se ve igual en los dos sitios. -->
+<div align="center">
+  <h1>IA en producción</h1>
+  <h3><em>Servir, medir y vigilar aplicaciones con modelos de lenguaje en Python</em></h3>
+  <p>por <strong>Hernán Díaz Rodríguez, PhD</strong> · Profesor en la Universidad de Oviedo</p>
+  <p>
+    <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es"><img src="https://img.shields.io/badge/Licencia-CC%20BY--NC%204.0-lightgrey.svg" alt="Licencia: CC BY-NC 4.0"></a>
+    <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python">
+    <img src="https://img.shields.io/badge/Colab-GPU%20T4%20gratuita-orange?logo=googlecolab" alt="Colab">
+  </p>
+</div>
+
+Cuadernos, código y datos del libro **IA en producción**. Una aplicación con un modelo de lenguaje funciona en el cuaderno. Después llegan los clientes: muchos a la vez, con prisa y a cualquier hora. El libro enseña a llevarla a producción y responde con medidas a las preguntas que aparecen entonces: cuánto tarda, cuánto cuesta, cuántos clientes aguanta y cómo se sabe que ha empezado a contestar mal.
+
+El ejemplo es siempre el mismo: el asistente de Ciclos Norte, una tienda de bicicletas inventada. En el mismo día de 450 mensajes, el servidor del primer capítulo contesta a tiempo 45; el del último, 449. El modelo es el mismo.
+
+---
+
+## Capítulos
+
+Cada capítulo tiene su cuaderno en Google Colab y su vídeo, con Robotín y el autor.
+
+| Cap. | Título | Cuaderno | Vídeo |
+|------|--------|----------|-------|
+| 1 | Del cuaderno al servicio | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/1_Del_cuaderno_al_servicio.ipynb) | próximamente |
+| 2 | Economía de la inferencia | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/2_Economia_de_la_inferencia.ipynb) | próximamente |
+| 3 | Un servidor de inferencia por dentro | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/3_Un_servidor_de_inferencia_por_dentro.ipynb) | próximamente |
+| 4 | Cuantización | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/4_Cuantizacion.ipynb) | próximamente |
+| 5 | Cachés | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/5_Caches.ipynb) | próximamente |
+| 6 | Enrutar entre modelos | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/6_Enrutar_entre_modelos.ipynb) | próximamente |
+| 7 | Picos de tráfico: colas, límites y degradación | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/7_Picos_de_trafico.ipynb) | próximamente |
+| 8 | Observabilidad: trazas, métricas y alertas | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/8_Observabilidad.ipynb) | próximamente |
+| 9 | Calidad en producción: deriva y regresiones | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/9_Calidad_en_produccion.ipynb) | próximamente |
+| 10 | Desplegar sin miedo: canarios y pruebas A/B | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/10_Desplegar_sin_miedo.ipynb) | próximamente |
+| 11 | Fiabilidad, caos y cumplimiento | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/11_Fiabilidad_caos_y_cumplimiento.ipynb) | próximamente |
+| 12 | Proyecto: el asistente en producción con su panel | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HernanDiaz/llm-in-production/blob/main/cuadernos/12_El_asistente_en_produccion.ipynb) | próximamente |
+
+---
+
+## Cómo usar los cuadernos
+
+- Pulsa **Abrir en Colab** y ejecuta las celdas en orden. La primera celda de código instala las bibliotecas.
+- Activa la GPU gratuita: *Entorno de ejecución → Cambiar tipo de entorno de ejecución → GPU T4*. El modelo ocupa unos 8 GB y la primera vez tarda unos minutos en descargarse.
+- Los cuadernos descargan solos, la primera vez, las carpetas `datos/` y `comun_libro/` de este repositorio. No hay que abrir ni ejecutar nada más.
+- Los experimentos completos llevan más tiempo que los cuadernos, que traen versiones cortas. Los resultados completos que cita el libro están guardados en `datos/resultados/capitulo_N/`. Los tiempos cambian de una GPU a otra; lo que debería mantenerse son las comparaciones.
+- Los capítulos 1, 6 y 12 pueden usar además un modelo más grande en [Groq](https://console.groq.com/), que tiene una capa gratuita. Es opcional: sin clave, los cuadernos siguen adelante. Si tienes una, guárdala en los *Secretos* de Colab con el nombre `CLAVE_API`, nunca escrita en una celda.
+
+---
+
+## Estructura del repositorio
+
+```
+llm-in-production/
+├── cuadernos/         ← Un cuaderno por capítulo
+├── comun_libro/       ← Las piezas comunes: motor, servidor, cliente, asistente, cachés, trazas…
+├── datos/
+│   ├── tienda/            ← Catálogo, existencias, pedidos, condiciones y preguntas de prueba
+│   ├── trafico/           ← Los 240 mensajes de un sábado
+│   ├── precios.json       ← Los precios que usan las cuentas del coste, con su fecha
+│   └── resultados/        ← Los resultados de los experimentos del libro
+├── cuaderno/N/        ← Los enlaces del libro a cada cuaderno en Colab
+└── video/N/           ← Los enlaces del libro a cada vídeo
+```
+
+Ciclos Norte, sus clientes y todos sus datos son inventados, también los correos, teléfonos y DNI que aparecen en algunos mensajes.
+
+---
+
+## El autor
+
+**Hernán Díaz Rodríguez** es profesor del Departamento de Ciencias de la Computación e Inteligencia Artificial de la **Universidad de Oviedo**, donde se doctoró en Informática. Trabajó cinco años como ingeniero de software en el **CERN**.
+
+[LinkedIn](https://www.linkedin.com/in/hernandiazrodriguez) · [Correo](mailto:hernan.diaz.rodriguez@gmail.com) · [Página de autor en Amazon](https://www.amazon.es/Hernan-Diaz-Rodriguez/e/B0GD8JQ9JB)
+
+---
+
+## Licencia
+
+Este material se distribuye bajo la licencia [Creative Commons Reconocimiento-NoComercial 4.0 Internacional (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/deed.es): se puede usar y adaptar para docencia y estudio citando al autor, pero no con fines comerciales.
+
+El modelo que usan los cuadernos, Qwen3-4B-Instruct-2507, se distribuye con licencia Apache 2.0.
+
+## Cómo citar
+
+```bibtex
+@book{diazrodriguez2027produccion,
+  author    = {Hern{\'a}n D{\'\i}az Rodr{\'\i}guez},
+  title     = {IA en producci{\'o}n. Servir, medir y vigilar aplicaciones con modelos de lenguaje en Python},
+  year      = {2027},
+  publisher = {Publicaci{\'o}n independiente},
+  url       = {https://github.com/HernanDiaz/llm-in-production}
+}
+```

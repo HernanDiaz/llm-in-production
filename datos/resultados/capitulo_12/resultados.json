@@ -1,0 +1,85 @@
+{
+ "capítulo 1": {
+  "mensajes": 450,
+  "desenlaces": {
+   "bien": 42,
+   "mal": 3,
+   "tarde": 316,
+   "error": 89
+  },
+  "a tiempo": 45,
+  "bien entre las atendidas": 0.933,
+  "p50": 962.21,
+  "p95": 1576.56,
+  "máximo": 1642.2,
+  "minutos": 50.5,
+  "caché": 0,
+  "degradadas": 0,
+  "coste": {
+   "gpu": 0.294,
+   "api": 0.0,
+   "por mil mensajes": 0.65
+  },
+  "canario": {
+   "actual": {
+    "mensajes": 413,
+    "bien": 40,
+    "suben al grande": 0,
+    "fuera de tema": 19
+   },
+   "nueva": {
+    "mensajes": 37,
+    "bien": 2,
+    "suben al grande": 0,
+    "fuera de tema": 0
+   }
+  },
+  "fallos del motor": {
+   "colgado": 13,
+   "cortado": 7,
+   "falta de memoria": 9
+  },
+  "existencias caídas": 29
+ },
+ "producción": {
+  "mensajes": 450,
+  "desenlaces": {
+   "bien": 397,
+   "mal": 52,
+   "reserva": 1
+  },
+  "a tiempo": 449,
+  "bien entre las atendidas": 0.884,
+  "p50": 0.06,
+  "p95": 9.85,
+  "máximo": 17.31,
+  "minutos": 32.9,
+  "caché": 286,
+  "degradadas": 1,
+  "coste": {
+   "gpu": 0.192,
+   "api": 0.0029,
+   "por mil mensajes": 0.43
+  },
+  "canario": {
+   "actual": {
+    "mensajes": 413,
+    "bien": 366,
+    "suben al grande": 11,
+    "fuera de tema": 0
+   },
+   "nueva": {
+    "mensajes": 37,
+    "bien": 31,
+    "suben al grande": 0,
+    "fuera de tema": 0
+   }
+  },
+  "fallos del motor": {
+   "cortado": 1
+  },
+  "existencias caídas": 2,
+  "llamadas al grande": 11,
+  "errores de la pasarela": {}
+ }
+}
