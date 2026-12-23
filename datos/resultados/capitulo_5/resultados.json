@@ -4402,7 +4402,7 @@
   "llamadas": 148,
   "de_la_cache": 199,
   "cache_equivocada": 49,
-  "aciertos": 166,
+  "aciertos": 163,
   "comprobables": 216,
   "filas": [
    {
@@ -4906,7 +4906,7 @@
     "llamadas": 0,
     "de_la_cache": "¿Cuánto cuesta enviar un pedido de 80 euros a Mallorca?",
     "cache_equivocada": true,
-    "bien": true,
+    "bien": false,
     "respuesta": "El costo de enviar un pedido de 80 euros a Mallorca es de 9,95 euros con un plazo de 3-5 días laborables."
    },
    {
@@ -5275,7 +5275,7 @@
     "llamadas": 0,
     "de_la_cache": "¿Cuánto cuesta enviar un pedido de 30 euros a Madrid?",
     "cache_equivocada": true,
-    "bien": true,
+    "bien": false,
     "respuesta": "El costo de enviar un pedido de 30 euros a Madrid es de 4,95 euros, con un plazo de 48 a 72 horas."
    },
    {
@@ -6256,7 +6256,7 @@
     "llamadas": 0,
     "de_la_cache": "¿Cuánto cuesta enviar un pedido de 80 euros a Mallorca?",
     "cache_equivocada": true,
-    "bien": true,
+    "bien": false,
     "respuesta": "El costo de enviar un pedido de 80 euros a Mallorca es de 9,95 euros con un plazo de 3-5 días laborables."
    },
    {

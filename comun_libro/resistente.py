@@ -83,7 +83,7 @@ def desenlace(m, respuesta, registro, segundos, error):
         return "bien" if a.comprobar(m, respuesta, registro) else "mal"
     r = a.sin_tildes(respuesta.lower())
     acierta = (a.NO_LO_SE[:25] not in respuesta and respuesta != a.RECHAZO
-               and any(a.sin_tildes(c.lower()) in r for c in m["claves"]))
+               and any(a.contiene(r, a.sin_tildes(c)) for c in m["claves"]))
     return "bien" if acierta else "mal"
 
 
@@ -230,11 +230,12 @@ class AsistenteResistente(Asistente):
                              f"sin servicio: {e}")
 
 
-# Lo que el registro cuidadoso no guarda nunca: los patrones del asistente y,
-# además, correos y teléfonos escritos con guiones o puntos.
+# Lo que el registro cuidadoso no guarda nunca: los patrones del asistente y, además,
+# correos, teléfonos con guiones o puntos y los nombres de los clientes de la tienda.
 OCULTAR = a.DATOS_PERSONALES | {
     "correo": r"[\w.+-]+@[\w-]+(?:\.[\w-]+)+",
-    "teléfono": r"(?<!\d)(?:\+34[ ]?)?[6-9]\d{2}[ .-]?\d{3}[ .-]?\d{3}(?!\d)"}
+    "teléfono": r"(?<!\d)(?:\+34[ ]?)?[6-9]\d{2}[ .-]?\d{3}[ .-]?\d{3}(?!\d)",
+    "nombre": "|".join({p["cliente"] for p in a.leer("pedidos.json").values()})}
 
 
 def publico(dato):

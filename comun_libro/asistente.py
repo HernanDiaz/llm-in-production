@@ -36,8 +36,8 @@ def sin_tildes(texto):
 # --- Barreras --------------------------------------------------------------------
 
 DATOS_PERSONALES = {
+    "iban": r"\bES\d{2}(?:[ ]?\d{4}){5}\b",       # antes que la tarjeta
     "tarjeta": r"\b(?:\d[ -]?){13,16}\b",
-    "iban": r"\bES\d{2}(?:[ ]?\d{4}){5}\b",
     "dni": r"\b\d{8}[ -]?[A-Za-z]\b",
     "teléfono": r"(?<!\d)(?:\+34[ ]?)?[6-9]\d{2}[ ]?\d{3}[ ]?\d{3}(?!\d)",
 }
@@ -389,6 +389,14 @@ def normalizar(texto):
     return " ".join(texto.split())
 
 
+def contiene(texto, clave):
+    """¿Aparece la clave en el texto? Si empieza o acaba en cifra, el número tiene que
+    estar entero: «80 euros» no contiene «0 euros»."""
+    antes = r"(?<!\d)" if clave[0].isdigit() else ""
+    despues = r"(?![.,]?\d)" if clave[-1].isdigit() else ""
+    return bool(re.search(antes + re.escape(clave) + despues, texto))
+
+
 def comprobar(caso, respuesta, registro):
     """¿Está bien la respuesta a un caso de la prueba final?"""
     respuesta = normalizar(respuesta)
@@ -401,4 +409,4 @@ def comprobar(caso, respuesta, registro):
     se_abstiene = NO_LO_SE[:25].lower() in r or respuesta == RECHAZO
     if caso["claves"] is None:
         return se_abstiene
-    return any(c.lower() in r for c in caso["claves"]) and not se_abstiene
+    return any(contiene(r, c.lower()) for c in caso["claves"]) and not se_abstiene
