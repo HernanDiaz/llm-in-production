@@ -12,7 +12,7 @@
 
 Cuadernos, código y datos del libro **IA en producción**. Una aplicación con un modelo de lenguaje funciona en el cuaderno. Después llegan los clientes: muchos a la vez, con prisa y a cualquier hora. El libro enseña a llevarla a producción y responde con medidas a las preguntas que aparecen entonces: cuánto tarda, cuánto cuesta, cuántos clientes aguanta y cómo se sabe que ha empezado a contestar mal.
 
-El ejemplo es siempre el mismo: el asistente de Ciclos Norte, una tienda de bicicletas inventada. En el mismo día de 450 mensajes, el servidor del primer capítulo contesta a tiempo 45; el del último, 449. El modelo es el mismo.
+El ejemplo es siempre el mismo: el asistente de Ciclos Norte, una tienda de bicicletas inventada. En el mismo día de 450 mensajes, el servidor del primer capítulo contesta a tiempo 45; el del último, 448. El modelo principal es el mismo.
 
 ---
 
