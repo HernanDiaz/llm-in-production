@@ -8,6 +8,10 @@
     <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python">
     <img src="https://img.shields.io/badge/Colab-GPU%20T4%20gratuita-orange?logo=googlecolab" alt="Colab">
   </p>
+  <p>
+    <a href="https://www.amazon.es/dp/B0HXQ4W7Q4"><img src="https://img.shields.io/badge/Amazon-Tapa%20blanda-FF9900?logo=amazon&logoColor=white" alt="Tapa blanda en Amazon"></a>
+    <a href="https://www.amazon.es/dp/B0HXN3JYLL"><img src="https://img.shields.io/badge/Amazon-Kindle-FF9900?logo=amazon&logoColor=white" alt="Kindle en Amazon"></a>
+  </p>
 </div>
 
 Cuadernos, código y datos del libro **IA en producción**. Una aplicación con un modelo de lenguaje funciona en el cuaderno. Después llegan los clientes: muchos a la vez, con prisa y a cualquier hora. El libro enseña a llevarla a producción y responde con medidas a las preguntas que aparecen entonces: cuánto tarda, cuánto cuesta, cuántos clientes aguanta y cómo se sabe que ha empezado a contestar mal.
@@ -67,6 +71,26 @@ llm-in-production/
 Ciclos Norte, sus clientes y todos sus datos son inventados, también los correos, teléfonos y DNI que aparecen en algunos mensajes.
 
 ---
+
+<!-- serie:inicio -->
+## La serie
+
+Este libro forma parte de la colección **IA en práctica** y abre su itinerario **Producción**. Se puede leer por separado. Los demás, del itinerario **Aplicaciones con LLM**, enseñan a construir lo que aquí se pone en producción.
+
+| N.º | Libro | Código | Amazon |
+|---|---|---|---|
+| 5 | Ingeniería de aplicaciones con modelos de lenguaje | [llm-engineering](https://github.com/HernanDiaz/llm-engineering) | [Tapa blanda](https://www.amazon.es/dp/B0HMXCBCTN) · [Kindle](https://www.amazon.es/dp/B0HMXG3NXM) |
+| 6 | Herramientas, MCP y skills | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills) | [Tapa blanda](https://www.amazon.es/dp/B0HPDMVMHN) · [Kindle](https://www.amazon.es/dp/B0HPB8LGLC) |
+| 7 | Agentes I: fundamentos | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations) | [Tapa blanda](https://www.amazon.es/dp/B0HNJPT51T) · [Kindle](https://www.amazon.es/dp/B0HNHBBPXW) |
+| 8 | Agentes II: trabajar con agentes en proyectos reales | [ai-agents-real-projects](https://github.com/HernanDiaz/ai-agents-real-projects) | [Tapa blanda](https://www.amazon.es/dp/B0HR1DYMHW) · [Kindle](https://www.amazon.es/dp/B0HQZQT9XL) |
+| 9 | Sistemas multiagente | [multi-agent-systems](https://github.com/HernanDiaz/multi-agent-systems) | [Tapa blanda](https://www.amazon.es/dp/B0HVR3KJ9Q) · [Kindle](https://www.amazon.es/dp/B0HVR7HGFK) |
+| 15 | **IA en producción** (este libro) | [llm-in-production](https://github.com/HernanDiaz/llm-in-production) | [Tapa blanda](https://www.amazon.es/dp/B0HXQ4W7Q4) · [Kindle](https://www.amazon.es/dp/B0HXN3JYLL) |
+
+¿Te ha servido el libro? Una reseña sincera en Amazon, aunque sea de dos líneas, ayuda mucho a que lo encuentren otros lectores: [escribir una reseña](https://www.amazon.es/review/create-review/?asin=B0HXN3JYLL).
+
+---
+
+<!-- serie:fin -->
 
 ## El autor
 
