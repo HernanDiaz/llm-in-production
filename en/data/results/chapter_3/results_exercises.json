@@ -1,0 +1,72 @@
+{
+ "5 grouped batches of 4": {
+  "summary": {
+   "queries": 40,
+   "correct": 35,
+   "errors": 0,
+   "first_text_p50": 1.9,
+   "first_text_p95": 13.14,
+   "total_p50": 4.48,
+   "total_p95": 16.01,
+   "per_minute": 13.15
+  },
+  "memory_gb": 12.1,
+  "maximum_first_text": 15.392566199996509
+ },
+ "5 grouped batches of 16": {
+  "summary": {
+   "queries": 40,
+   "correct": 35,
+   "errors": 0,
+   "first_text_p50": 1.88,
+   "first_text_p95": 14.01,
+   "total_p50": 4.73,
+   "total_p95": 17.34,
+   "per_minute": 13.14
+  },
+  "memory_gb": 12.1,
+  "maximum_first_text": 16.396430599997984
+ },
+ "8 continuous batching at 64": {
+  "summary": {
+   "queries": 60,
+   "correct": 53,
+   "errors": 0,
+   "first_text_p50": 7.32,
+   "first_text_p95": 15.64,
+   "total_p50": 12.63,
+   "total_p95": 21.06,
+   "per_minute": 44.75
+  },
+  "memory_gb": 12.9,
+  "maximum_first_text": 17.626797899996745
+ },
+ "6 memory 0.3": {
+  "summary": {
+   "queries": 86,
+   "correct": 75,
+   "errors": 0,
+   "first_text_p50": 67.7,
+   "first_text_p95": 189.31,
+   "total_p50": 71.51,
+   "total_p95": 199.08,
+   "per_minute": 13.96
+  },
+  "memory_gb": 12.1,
+  "maximum_first_text": 219.27567510001245
+ },
+ "6 memory 0.7": {
+  "summary": {
+   "queries": 86,
+   "correct": 75,
+   "errors": 0,
+   "first_text_p50": 1.7,
+   "first_text_p95": 5.47,
+   "total_p50": 4.64,
+   "total_p95": 12.2,
+   "per_minute": 27.48
+  },
+  "memory_gb": 13.7,
+  "maximum_first_text": 6.021296099992469
+ }
+}

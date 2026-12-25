@@ -1,0 +1,176 @@
+[
+ {
+  "query": "If I return something, how many days until I get my money back?",
+  "keys": [
+   "14 days"
+  ]
+ },
+ {
+  "query": "If I buy something on sale, can I still return it?",
+  "keys": [
+   "same return",
+   "same condition",
+   "same terms"
+  ]
+ },
+ {
+  "query": "How much is the cheapest tune-up at the repair shop?",
+  "keys": [
+   "35"
+  ]
+ },
+ {
+  "query": "Can I pay with Apple Pay?",
+  "keys": [
+   "apple pay"
+  ]
+ },
+ {
+  "query": "How long is a gift card valid for?",
+  "keys": [
+   "one year",
+   "1 year",
+   "a year"
+  ]
+ },
+ {
+  "query": "Can I use two coupons on the same order?",
+  "keys": [
+   "one coupon",
+   "1 coupon",
+   "a single coupon"
+  ]
+ },
+ {
+  "query": "What amounts do gift cards come in?",
+  "keys": [
+   "100"
+  ]
+ },
+ {
+  "query": "How much does it cost to rent a bike for a day?",
+  "keys": [
+   "20"
+  ]
+ },
+ {
+  "query": "Does a bike rental include a lock?",
+  "keys": [
+   "lock"
+  ]
+ },
+ {
+  "query": "How late are you open on weekdays?",
+  "keys": [
+   "8 p.m.",
+   "8 pm",
+   "8pm",
+   "8:00"
+  ]
+ },
+ {
+  "query": "What phone number can I call?",
+  "keys": [
+   "555-0100"
+  ]
+ },
+ {
+  "query": "How many miles can an e-bike do on one charge?",
+  "keys": [
+   "75"
+  ]
+ },
+ {
+  "query": "How many hours does the battery take to charge?",
+  "keys": [
+   "4 and 6",
+   "4 to 6",
+   "4-6"
+  ]
+ },
+ {
+  "query": "Do you have anything for a 2-year-old?",
+  "keys": [
+   "without pedals",
+   "no pedals",
+   "balance bike"
+  ]
+ },
+ {
+  "query": "Can I try an e-bike at the store?",
+  "keys": [
+   "appointment"
+  ]
+ },
+ {
+  "query": "Does the warranty cover worn brake pads?",
+  "keys": [
+   "wear"
+  ]
+ },
+ {
+  "query": "How do I download the invoice for my purchase?",
+  "keys": [
+   "my orders"
+  ]
+ },
+ {
+  "query": "I received a defective product, what do I do?",
+  "keys": [
+   "48 hours"
+  ]
+ },
+ {
+  "query": "How do I go about returning a product?",
+  "keys": [
+   "my orders"
+  ]
+ },
+ {
+  "query": "If I exchange a product for another size, do I pay for the second shipment?",
+  "keys": [
+   "free",
+   "no cost",
+   "no charge"
+  ]
+ },
+ {
+  "query": "Over how many months can I finance a $500 purchase?",
+  "keys": [
+   "12"
+  ]
+ },
+ {
+  "query": "What order amount do I need to avoid shipping costs?",
+  "keys": [
+   "50"
+  ]
+ },
+ {
+  "query": "Will you let me know when a sold-out product is back?",
+  "keys": [
+   "notify me"
+  ]
+ },
+ {
+  "query": "Do you ship to France?",
+  "keys": [
+   "quote"
+  ]
+ },
+ {
+  "query": "How long does an order take to get to Anchorage?",
+  "keys": [
+   "3-5",
+   "3 to 5",
+   "3 and 5",
+   "three to five"
+  ]
+ },
+ {
+  "query": "What comes in the bike box to assemble it?",
+  "keys": [
+   "tools"
+  ]
+ }
+]

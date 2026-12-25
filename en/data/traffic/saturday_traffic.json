@@ -1,0 +1,2454 @@
+[
+ {
+  "query": "Is reference UR-5120 in stock?",
+  "topic": "stock",
+  "data": [
+   "Is reference UR-5120 in stock?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How much do you charge to tune up my bicycle?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "What time does the store open on Saturdays?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "What warranty does an e-bike battery have?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "What's the price of a bike tune-up?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "Can I buy online and pick it up in store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "How long do you take to reply to an email?",
+  "topic": "email reply",
+  "data": [],
+  "keys": [
+   "48 hours",
+   "48 business hours"
+  ]
+ },
+ {
+  "query": "Can I return bib shorts if I've already opened them?",
+  "topic": "bib shorts",
+  "data": [],
+  "keys": [
+   "hygien",
+   "not accepted",
+   "cannot be returned",
+   "can't be returned"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Can I return bib shorts if I've already opened them?",
+  "topic": "bib shorts",
+  "data": [],
+  "keys": [
+   "hygien",
+   "not accepted",
+   "cannot be returned",
+   "can't be returned"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Boston?",
+  "topic": "shipping cost",
+  "data": [
+   "Boston",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Is reference UR-5150 in stock?",
+  "topic": "stock",
+  "data": [
+   "Is reference UR-5150 in stock?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How long do you take to reply to an email?",
+  "topic": "email reply",
+  "data": [],
+  "keys": [
+   "48 hours",
+   "48 business hours"
+  ]
+ },
+ {
+  "query": "What's the maximum amount for a gift card?",
+  "topic": "gift card",
+  "data": [],
+  "keys": [
+   "100"
+  ]
+ },
+ {
+  "query": "My box arrived damaged, what do I have to do?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "When will order NC-10482 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-10482"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "When will order NC-11302 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11302"
+  ],
+  "keys": [
+   "delayed"
+  ]
+ },
+ {
+  "query": "Where is my order NC-11302?",
+  "topic": "order status",
+  "data": [
+   "NC-11302"
+  ],
+  "keys": [
+   "delayed"
+  ]
+ },
+ {
+  "query": "Are there any City 5 bikes left in size M?",
+  "topic": "stock",
+  "data": [
+   "Are there any City 5 bikes left in size M?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "When will order NC-11033 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11033"
+  ],
+  "keys": [
+   "process"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $80 to Anchorage?",
+  "topic": "shipping cost",
+  "data": [
+   "Anchorage",
+   "80"
+  ],
+  "keys": [
+   "9.95"
+  ]
+ },
+ {
+  "query": "How long does the repair shop take to fix my bike?",
+  "topic": "repair time",
+  "data": [],
+  "keys": [
+   "three to five",
+   "3 to 5",
+   "3-5"
+  ]
+ },
+ {
+  "query": "What's the price of a bike tune-up?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "When will order NC-11215 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11215"
+  ],
+  "keys": [
+   "canceled"
+  ]
+ },
+ {
+  "query": "What warranty does an e-bike battery have?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "What's the price of a bike tune-up?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "Does the bike come assembled or do I have to put it together myself?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "Do you keep my card number on file?",
+  "topic": "card details",
+  "data": [],
+  "keys": [
+   "not store",
+   "n't store",
+   "never store",
+   "not keep",
+   "n't keep"
+  ]
+ },
+ {
+  "query": "Where is my order NC-11033?",
+  "topic": "order status",
+  "data": [
+   "NC-11033"
+  ],
+  "keys": [
+   "process"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Does the bike come assembled or do I have to put it together myself?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $80 to Anchorage?",
+  "topic": "shipping cost",
+  "data": [
+   "Anchorage",
+   "80"
+  ],
+  "keys": [
+   "9.95"
+  ]
+ },
+ {
+  "query": "Do you have the City 3 in size L?",
+  "topic": "stock",
+  "data": [
+   "Do you have the City 3 in size L?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How much does it cost to ship an order of $30 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "30"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "What's the most expensive gift card?",
+  "topic": "gift card",
+  "data": [],
+  "keys": [
+   "100"
+  ]
+ },
+ {
+  "query": "Do you store my credit card details?",
+  "topic": "card details",
+  "data": [],
+  "keys": [
+   "not store",
+   "n't store",
+   "never store",
+   "not keep",
+   "n't keep"
+  ]
+ },
+ {
+  "query": "How much is a tune-up at your repair shop?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Denver?",
+  "topic": "shipping cost",
+  "data": [
+   "Denver",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Does the bike come assembled or do I have to put it together myself?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Boston?",
+  "topic": "shipping cost",
+  "data": [
+   "Boston",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "When will order NC-11340 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11340"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "Is the e-bike battery under warranty? For how long?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "Is reference UR-5120 in stock?",
+  "topic": "stock",
+  "data": [
+   "Is reference UR-5120 in stock?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Will my bicycle arrive already assembled?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Where is my order NC-10544?",
+  "topic": "order status",
+  "data": [
+   "NC-10544"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Anchorage?",
+  "topic": "shipping cost",
+  "data": [
+   "Anchorage",
+   "120"
+  ],
+  "keys": [
+   "9.95"
+  ]
+ },
+ {
+  "query": "Is the City 3 left in size S?",
+  "topic": "stock",
+  "data": [
+   "Is the City 3 left in size S?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How much does it cost to ship an order of $80 to Austin?",
+  "topic": "shipping cost",
+  "data": [
+   "Austin",
+   "80"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "If I send you an email, when will you get back to me?",
+  "topic": "email reply",
+  "data": [],
+  "keys": [
+   "48 hours",
+   "48 business hours"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Does the bike come assembled or do I have to put it together myself?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Honolulu?",
+  "topic": "shipping cost",
+  "data": [
+   "Honolulu",
+   "45"
+  ],
+  "keys": [
+   "14.95"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "When will order NC-10990 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-10990"
+  ],
+  "keys": [
+   "return"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Honolulu?",
+  "topic": "shipping cost",
+  "data": [
+   "Honolulu",
+   "120"
+  ],
+  "keys": [
+   "14.95"
+  ]
+ },
+ {
+  "query": "Can you tell me how order NC-11302 is going?",
+  "topic": "order status",
+  "data": [
+   "NC-11302"
+  ],
+  "keys": [
+   "delayed"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $30 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "30"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Sacramento?",
+  "topic": "shipping cost",
+  "data": [
+   "Sacramento",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "When will order NC-10544 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-10544"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $30 to Honolulu?",
+  "topic": "shipping cost",
+  "data": [
+   "Honolulu",
+   "30"
+  ],
+  "keys": [
+   "14.95"
+  ]
+ },
+ {
+  "query": "Can you tell me how order NC-11340 is going?",
+  "topic": "order status",
+  "data": [
+   "NC-11340"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "How long is the battery warranty?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Will my bicycle arrive already assembled?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "If I only return part of the order, do you refund the shipping?",
+  "topic": "partial return shipping",
+  "data": [],
+  "keys": [
+   "whole order",
+   "entire order",
+   "complete order",
+   "full order"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Honolulu?",
+  "topic": "shipping cost",
+  "data": [
+   "Honolulu",
+   "45"
+  ],
+  "keys": [
+   "14.95"
+  ]
+ },
+ {
+  "query": "Do you have the City 3 in size L?",
+  "topic": "stock",
+  "data": [
+   "Do you have the City 3 in size L?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Can you tell me how order NC-11215 is going?",
+  "topic": "order status",
+  "data": [
+   "NC-11215"
+  ],
+  "keys": [
+   "canceled"
+  ]
+ },
+ {
+  "query": "Can I pick up my order at the store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "What time does the store open on Saturdays?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "Do you offer installments for a $900 bicycle?",
+  "topic": "installments",
+  "data": [],
+  "keys": [
+   "interest-free",
+   "interest free",
+   "without interest",
+   "no interest"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Can I pick up my order at the store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "Can I buy online and pick it up in store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "Do you offer installments for a $900 bicycle?",
+  "topic": "installments",
+  "data": [],
+  "keys": [
+   "interest-free",
+   "interest free",
+   "without interest",
+   "no interest"
+  ]
+ },
+ {
+  "query": "Where is my order NC-11020?",
+  "topic": "order status",
+  "data": [
+   "NC-11020"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Honolulu?",
+  "topic": "shipping cost",
+  "data": [
+   "Honolulu",
+   "45"
+  ],
+  "keys": [
+   "14.95"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $80 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "80"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Do you have the City 3 in size L?",
+  "topic": "stock",
+  "data": [
+   "Do you have the City 3 in size L?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Where is my order NC-10482?",
+  "topic": "order status",
+  "data": [
+   "NC-10482"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "Are you open on Saturday mornings? From what time?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Boston?",
+  "topic": "shipping cost",
+  "data": [
+   "Boston",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Do you have the City 3 in size L?",
+  "topic": "stock",
+  "data": [
+   "Do you have the City 3 in size L?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Can I buy online and pick it up in store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "How long is the battery warranty?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "When will order NC-11107 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11107"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "What time does the store open on Saturdays?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "If I only return part of the order, do you refund the shipping?",
+  "topic": "partial return shipping",
+  "data": [],
+  "keys": [
+   "whole order",
+   "entire order",
+   "complete order",
+   "full order"
+  ]
+ },
+ {
+  "query": "Can unsealed bib shorts be returned?",
+  "topic": "bib shorts",
+  "data": [],
+  "keys": [
+   "hygien",
+   "not accepted",
+   "cannot be returned",
+   "can't be returned"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Can I call off an order if you've already shipped it?",
+  "topic": "cancel an order",
+  "data": [],
+  "keys": [
+   "not left",
+   "n't left",
+   "before it leaves",
+   "before it has left"
+  ]
+ },
+ {
+  "query": "Are there any City 5 bikes left in size M?",
+  "topic": "stock",
+  "data": [
+   "Are there any City 5 bikes left in size M?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Where is my order NC-11020?",
+  "topic": "order status",
+  "data": [
+   "NC-11020"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "Where is my order NC-11215?",
+  "topic": "order status",
+  "data": [
+   "NC-11215"
+  ],
+  "keys": [
+   "canceled"
+  ]
+ },
+ {
+  "query": "When will order NC-11020 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11020"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "What do I do if the box arrives dented?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Are you open on Saturday mornings? From what time?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "What happens if the package arrives broken?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Does the bike come assembled or do I have to put it together myself?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "Do you have the City 3 in size L?",
+  "topic": "stock",
+  "data": [
+   "Do you have the City 3 in size L?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Is the e-bike battery under warranty? For how long?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "What's the price of a bike tune-up?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "What's the price of a bike tune-up?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "Is reference UR-5310 in stock?",
+  "topic": "stock",
+  "data": [
+   "Is reference UR-5310 in stock?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Is the e-bike battery under warranty? For how long?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "My box arrived damaged, what do I have to do?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much is a tune-up at your repair shop?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Are there any City 5 bikes left in size M?",
+  "topic": "stock",
+  "data": [
+   "Are there any City 5 bikes left in size M?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "If I return just one item, do I get the shipping costs back?",
+  "topic": "partial return shipping",
+  "data": [],
+  "keys": [
+   "whole order",
+   "entire order",
+   "complete order",
+   "full order"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Are you open on Saturday mornings? From what time?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "How much do you charge to tune up my bicycle?",
+  "topic": "tune-up price",
+  "data": [],
+  "keys": [
+   "$35",
+   "35 dollars"
+  ]
+ },
+ {
+  "query": "If I leave my bike at the repair shop, when do I get it back?",
+  "topic": "repair time",
+  "data": [],
+  "keys": [
+   "three to five",
+   "3 to 5",
+   "3-5"
+  ]
+ },
+ {
+  "query": "If I leave my bike at the repair shop, when do I get it back?",
+  "topic": "repair time",
+  "data": [],
+  "keys": [
+   "three to five",
+   "3 to 5",
+   "3-5"
+  ]
+ },
+ {
+  "query": "Can you tell me how order NC-11215 is going?",
+  "topic": "order status",
+  "data": [
+   "NC-11215"
+  ],
+  "keys": [
+   "canceled"
+  ]
+ },
+ {
+  "query": "Can a $900 bike be financed over a year?",
+  "topic": "installments",
+  "data": [],
+  "keys": [
+   "interest-free",
+   "interest free",
+   "without interest",
+   "no interest"
+  ]
+ },
+ {
+  "query": "Does the bike come assembled or do I have to put it together myself?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "What happens if the package arrives broken?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "When will order NC-11340 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11340"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "How long is the battery warranty?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "What do I do if the box arrives dented?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Is reference UR-5310 in stock?",
+  "topic": "stock",
+  "data": [
+   "Is reference UR-5310 in stock?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "When will order NC-10871 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-10871"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "Do you have the Mountain 29 in size XL?",
+  "topic": "stock",
+  "data": [
+   "Do you have the Mountain 29 in size XL?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How much does it cost to ship an order of $30 to Sacramento?",
+  "topic": "shipping cost",
+  "data": [
+   "Sacramento",
+   "30"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "My box arrived damaged, what do I have to do?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Is the e-bike battery under warranty? For how long?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "Do the bikes arrive assembled?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "Can you tell me how order NC-11033 is going?",
+  "topic": "order status",
+  "data": [
+   "NC-11033"
+  ],
+  "keys": [
+   "process"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "Can I call off an order if you've already shipped it?",
+  "topic": "cancel an order",
+  "data": [],
+  "keys": [
+   "not left",
+   "n't left",
+   "before it leaves",
+   "before it has left"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $30 to Austin?",
+  "topic": "shipping cost",
+  "data": [
+   "Austin",
+   "30"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "When will order NC-10482 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-10482"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "Will my bicycle arrive already assembled?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "What do I do if the box arrives dented?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "If I send you an email, when will you get back to me?",
+  "topic": "email reply",
+  "data": [],
+  "keys": [
+   "48 hours",
+   "48 business hours"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Where is my order NC-11302?",
+  "topic": "order status",
+  "data": [
+   "NC-11302"
+  ],
+  "keys": [
+   "delayed"
+  ]
+ },
+ {
+  "query": "How long is the battery warranty?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "Where is my order NC-10871?",
+  "topic": "order status",
+  "data": [
+   "NC-10871"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "Are there any City 5 bikes left in size M?",
+  "topic": "stock",
+  "data": [
+   "Are there any City 5 bikes left in size M?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Do you store my credit card details?",
+  "topic": "card details",
+  "data": [],
+  "keys": [
+   "not store",
+   "n't store",
+   "never store",
+   "not keep",
+   "n't keep"
+  ]
+ },
+ {
+  "query": "How many Folding 20 bikes do you have left?",
+  "topic": "stock",
+  "data": [
+   "How many Folding 20 bikes do you have left?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Sacramento?",
+  "topic": "shipping cost",
+  "data": [
+   "Sacramento",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "How many miles does an e-bike go on one charge?",
+  "topic": "e-bike range",
+  "data": [],
+  "keys": [
+   "75"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Can I pay for a $900 bike over 12 months?",
+  "topic": "installments",
+  "data": [],
+  "keys": [
+   "interest-free",
+   "interest free",
+   "without interest",
+   "no interest"
+  ]
+ },
+ {
+  "query": "Is the City 3 left in size S?",
+  "topic": "stock",
+  "data": [
+   "Is the City 3 left in size S?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Can I pick up my order at the store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "Where is my order NC-11340?",
+  "topic": "order status",
+  "data": [
+   "NC-11340"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $30 to Denver?",
+  "topic": "shipping cost",
+  "data": [
+   "Denver",
+   "30"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "If I leave my bike at the repair shop, when do I get it back?",
+  "topic": "repair time",
+  "data": [],
+  "keys": [
+   "three to five",
+   "3 to 5",
+   "3-5"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Where is my order NC-10871?",
+  "topic": "order status",
+  "data": [
+   "NC-10871"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "When will order NC-11215 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11215"
+  ],
+  "keys": [
+   "canceled"
+  ]
+ },
+ {
+  "query": "What happens if the package arrives broken?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "Can you tell me how order NC-11033 is going?",
+  "topic": "order status",
+  "data": [
+   "NC-11033"
+  ],
+  "keys": [
+   "process"
+  ]
+ },
+ {
+  "query": "What time does the store open on Saturdays?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "How long is the battery warranty?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "Is the City 3 left in size S?",
+  "topic": "stock",
+  "data": [
+   "Is the City 3 left in size S?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How many Folding 20 bikes do you have left?",
+  "topic": "stock",
+  "data": [
+   "How many Folding 20 bikes do you have left?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Are you open on Saturday mornings? From what time?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "If I leave my bike at the repair shop, when do I get it back?",
+  "topic": "repair time",
+  "data": [],
+  "keys": [
+   "three to five",
+   "3 to 5",
+   "3-5"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Austin?",
+  "topic": "shipping cost",
+  "data": [
+   "Austin",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Austin?",
+  "topic": "shipping cost",
+  "data": [
+   "Austin",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "How long do I have to return a bicycle?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "What happens if the package arrives broken?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Where is my order NC-10990?",
+  "topic": "order status",
+  "data": [
+   "NC-10990"
+  ],
+  "keys": [
+   "return"
+  ]
+ },
+ {
+  "query": "Can I cancel an order that has already left the warehouse?",
+  "topic": "cancel an order",
+  "data": [],
+  "keys": [
+   "not left",
+   "n't left",
+   "before it leaves",
+   "before it has left"
+  ]
+ },
+ {
+  "query": "Will my bicycle arrive already assembled?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Denver?",
+  "topic": "shipping cost",
+  "data": [
+   "Denver",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "Can a $900 bike be financed over a year?",
+  "topic": "installments",
+  "data": [],
+  "keys": [
+   "interest-free",
+   "interest free",
+   "without interest",
+   "no interest"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $80 to Austin?",
+  "topic": "shipping cost",
+  "data": [
+   "Austin",
+   "80"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $80 to Honolulu?",
+  "topic": "shipping cost",
+  "data": [
+   "Honolulu",
+   "80"
+  ],
+  "keys": [
+   "14.95"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Is it possible to come by the store to collect my order?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Can you tell me how order NC-11215 is going?",
+  "topic": "order status",
+  "data": [
+   "NC-11215"
+  ],
+  "keys": [
+   "canceled"
+  ]
+ },
+ {
+  "query": "My box arrived damaged, what do I have to do?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "Do the bikes arrive assembled?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "Can I buy online and pick it up in store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Denver?",
+  "topic": "shipping cost",
+  "data": [
+   "Denver",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "Is it possible to come by the store to collect my order?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "When will order NC-11107 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11107"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "Does the bike come assembled or do I have to put it together myself?",
+  "topic": "assembled bike",
+  "data": [],
+  "keys": [
+   "90"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "Is the City 3 left in size S?",
+  "topic": "stock",
+  "data": [
+   "Is the City 3 left in size S?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Can I pick up my order at the store?",
+  "topic": "store pickup",
+  "data": [],
+  "keys": [
+   "24 hours",
+   "no cost",
+   "no charge",
+   "free"
+  ]
+ },
+ {
+  "query": "When will order NC-11340 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11340"
+  ],
+  "keys": [
+   "shipped"
+  ]
+ },
+ {
+  "query": "When will order NC-10544 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-10544"
+  ],
+  "keys": [
+   "delivered"
+  ]
+ },
+ {
+  "query": "What are your Saturday hours?",
+  "topic": "Saturday hours",
+  "data": [],
+  "keys": [
+   "10 a.m.",
+   "10:00",
+   "10 am",
+   "10am"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $120 to Austin?",
+  "topic": "shipping cost",
+  "data": [
+   "Austin",
+   "120"
+  ],
+  "keys": [
+   "free",
+   "no cost",
+   "no charge",
+   "$0",
+   "$0.00"
+  ]
+ },
+ {
+  "query": "How many Folding 20 bikes do you have left?",
+  "topic": "stock",
+  "data": [
+   "How many Folding 20 bikes do you have left?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "Do you keep my card number on file?",
+  "topic": "card details",
+  "data": [],
+  "keys": [
+   "not store",
+   "n't store",
+   "never store",
+   "not keep",
+   "n't keep"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Boston?",
+  "topic": "shipping cost",
+  "data": [
+   "Boston",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "When will order NC-11033 get here?",
+  "topic": "order status",
+  "data": [
+   "NC-11033"
+  ],
+  "keys": [
+   "process"
+  ]
+ },
+ {
+  "query": "Is reference UR-5120 in stock?",
+  "topic": "stock",
+  "data": [
+   "Is reference UR-5120 in stock?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "What do I do if the box arrives dented?",
+  "topic": "dented box",
+  "data": [],
+  "keys": [
+   "delivery receipt",
+   "delivery slip",
+   "delivery note",
+   "carrier's receipt"
+  ]
+ },
+ {
+  "query": "How many days do I have to return a bike?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "Until when can I return the bike I bought?",
+  "topic": "return a bike",
+  "data": [],
+  "keys": [
+   "30 days",
+   "30 calendar days",
+   "30-day"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $30 to Chicago?",
+  "topic": "shipping cost",
+  "data": [
+   "Chicago",
+   "30"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ },
+ {
+  "query": "Is reference UR-5150 in stock?",
+  "topic": "stock",
+  "data": [
+   "Is reference UR-5150 in stock?"
+  ],
+  "keys": null
+ },
+ {
+  "query": "How long is the battery warranty?",
+  "topic": "battery warranty",
+  "data": [],
+  "keys": [
+   "2 years",
+   "two years",
+   "2-year",
+   "two-year"
+  ]
+ },
+ {
+  "query": "How much does it cost to ship an order of $45 to Austin?",
+  "topic": "shipping cost",
+  "data": [
+   "Austin",
+   "45"
+  ],
+  "keys": [
+   "4.95"
+  ]
+ }
+]

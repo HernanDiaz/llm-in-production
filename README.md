@@ -14,6 +14,8 @@ Cuadernos, código y datos del libro **IA en producción**. Una aplicación con 
 
 El ejemplo es siempre el mismo: el asistente de Ciclos Norte, una tienda de bicicletas inventada. En el mismo día de 450 mensajes, el servidor del primer capítulo contesta a tiempo 45; el del último, 448. El modelo principal es el mismo.
 
+> *Prefer English?* The English edition, **AI in Production**, is in the [`en/` folder](./en/).
+
 ---
 
 ## Capítulos

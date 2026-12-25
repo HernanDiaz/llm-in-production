@@ -1,0 +1,240 @@
+1798119689.169 INFO message 0 served in 9.04 s: The reference UR-5120 (City 3) is in stock for size S (2 units) and M (4 units). Size L is currently out of stock. No re
+1798119695.389 INFO message 1 served in 6.22 s: The basic tune-up costs $35 and includes adjusting the gears and brakes, lubricating the drivetrain, and checking tire p
+1798119697.786 INFO message 2 served in 2.40 s: The store opens at 10 a.m. on Saturdays.
+1798119703.973 INFO message 3 served in 6.19 s: All e-bike batteries come with a 2-year warranty from delivery, during which they must maintain at least 70% of their ca
+1798119708.438 INFO message 4 served in 4.47 s: The price of a basic bike tune-up is $35. The first tune-up for bikes bought at North Cycles is free if done within six 
+1798119711.792 INFO message 5 served in 3.35 s: Yes, you can buy online and pick up your order in store by choosing “In-store pickup” at checkout.
+1798119714.195 INFO message 6 served in 2.40 s: We reply to emails within 48 business hours at most.
+1798119717.470 INFO message 7 served in 3.27 s: No, returns of bib shorts or technical underwear that have been unsealed are not accepted for hygiene reasons.
+1798119722.036 INFO message 8 served in 4.57 s: You have 30 days from delivery to return a bicycle, as long as it is unused, in its original packaging, and has not exce
+1798119725.149 INFO message 9 served in 3.11 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798119728.258 INFO message 10 served in 3.11 s: No, returns of bib shorts or technical underwear that have been unsealed are not accepted for hygiene reasons.
+1798119734.694 INFO message 11 served in 6.44 s: The shipping cost for an order of $120 to Boston is $0. Delivery takes 2-3 business days.
+1798119741.051 INFO message 12 served in 6.36 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798119748.338 INFO message 13 served in 7.29 s: The reference UR-5150 (City 5) is currently in stock for size M (3 units) and size L (1 unit). Size S is out of stock. N
+1798119750.782 INFO message 14 served in 2.44 s: We reply to emails within 48 business hours at most.
+1798119753.252 INFO message 15 served in 2.47 s: The maximum amount for a gift card is $100.
+1798119757.505 INFO message 16 served in 4.25 s: You must note the damage on the carrier's delivery receipt before signing and report it within 48 hours of delivery with
+1798119764.383 INFO message 17 served in 6.88 s: Your order NC-10482 for a City 5 bicycle has been delivered. It arrived on September 17, 2026, in Seattle.
+1798119771.358 INFO message 18 served in 6.98 s: Your order NC-11302 is delayed and expected to arrive on October 15, 2026. The delay is due to the size L being out of s
+1798119778.954 INFO message 19 served in 7.60 s: Your order NC-11302 is delayed. It's currently stuck because the size L Mountain 29 is out of stock, with an expected de
+1798119783.699 INFO message 20 served in 4.74 s: Yes, there are 3 City 5 bikes left in size M.
+1798119789.629 INFO message 21 served in 5.93 s: Your order NC-11033 is currently processing and is expected to arrive on October 13, 2026.
+1798119794.810 INFO message 22 served in 5.18 s: You have 30 days from delivery to return a bicycle, as long as it is unused, in its original packaging, and has not exce
+1798119801.091 INFO message 23 served in 6.28 s: The shipping cost for an order of $80 to Anchorage is $9.95 with delivery in 3-5 business days.
+1798119803.133 INFO message 24 served in 2.04 s: Repairs usually take three to five business days.
+1798119807.416 INFO message 25 served in 4.28 s: The price of a basic bike tune-up is $35. The first tune-up for bikes bought at North Cycles is free if done within six 
+1798119813.671 INFO message 26 served in 6.25 s: Order NC-11215 was canceled by the customer and never shipped. A refund was issued on October 3, 2026.
+1798119819.754 INFO message 27 served in 6.08 s: All e-bike batteries come with a 2-year warranty from delivery, during which they must maintain at least 70% of their ca
+1798119824.035 INFO message 28 served in 4.28 s: The price of a basic bike tune-up is $35. The first tune-up for bikes bought at North Cycles is free if done within six 
+1798119828.317 INFO message 29 served in 4.28 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798119831.312 INFO message 30 served in 2.99 s: No, North Cycles never stores card details. Card payments are processed through a secure payment gateway.
+1798119837.444 INFO message 31 served in 6.13 s: Your order NC-11033 is currently processing and is expected to deliver on October 13, 2026, to Chicago.
+1798119840.513 INFO message 32 served in 3.07 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798119846.239 INFO message 33 served in 5.73 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798119850.461 INFO message 34 served in 4.22 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798119853.597 INFO message 35 served in 3.14 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798119859.854 INFO message 36 served in 6.26 s: The shipping cost for an order of $80 to Anchorage is $9.95 with delivery in 3-5 business days.
+1798119864.474 INFO message 37 served in 4.62 s: No, the City 3 in size L is currently out of stock.
+1798119870.635 INFO message 38 served in 6.16 s: The shipping cost for an order of $30 to Chicago is $4.95 with delivery in 2-3 business days.
+1798119871.650 INFO message 39 served in 1.01 s: I don't have that information; I'm passing your question to the team.
+1798119874.669 INFO message 40 served in 3.02 s: No, North Cycles never stores card details. Card payments are processed through a secure payment gateway.
+1798119880.563 INFO message 41 served in 5.89 s: The basic tune-up costs $35 and includes adjusting the gears and brakes, lubricating the drivetrain, and checking tire p
+1798119886.361 INFO message 42 served in 5.80 s: The shipping cost for an order of $45 to Denver is $4.95 with 2-3 business day delivery.
+1798119892.000 INFO message 43 served in 5.64 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798119896.147 INFO message 44 served in 4.15 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798119902.055 INFO message 45 served in 5.91 s: The shipping cost for an order of $120 to Boston is $0. Delivery takes 2-3 business days.
+1798119905.054 INFO message 46 served in 3.00 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798119910.660 INFO message 47 served in 5.61 s: Your order NC-11340 is shipped and expected to arrive on October 14, 2026.
+1798119915.026 INFO message 48 served in 4.37 s: Yes, the e-bike battery is covered under a 2-year warranty from delivery. It must maintain at least 70% of its capacity 
+1798119922.751 INFO message 49 served in 7.73 s: The reference UR-5120 (City 3) is in stock for size S (2 units) and M (4 units). Size L is currently out of stock. No re
+1798119926.932 INFO message 50 served in 4.18 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798119931.406 INFO message 51 served in 4.47 s: You have 30 days from delivery to return a bicycle, as long as it is unused, in its original packaging, and has not exce
+1798119939.254 INFO message 52 served in 7.85 s: Your order NC-10544 for Touring Panniers 40 has been delivered to Boise. It was shipped on September 2, 2026, and delive
+1798119945.565 INFO message 53 served in 6.31 s: The shipping cost for an order of $120 to Anchorage is $9.95 with delivery in 3-5 business days.
+1798119950.664 INFO message 54 served in 5.10 s: Yes, the City 3 in size S is in stock. There are 2 units available.
+1798119956.202 INFO message 55 served in 5.54 s: The shipping cost for an order of $80 to Austin is $0. Delivery takes 2-3 business days.
+1798119962.002 INFO message 56 served in 5.80 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798119964.134 INFO message 57 served in 2.13 s: We reply within 48 business hours at most.
+1798119969.903 INFO message 58 served in 5.77 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798119973.125 INFO message 59 served in 3.22 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798119978.873 INFO message 60 served in 5.75 s: The shipping cost for an order of $120 to Chicago is $0. Delivery takes 2-3 business days.
+1798119979.632 INFO message 61 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798119980.427 INFO message 62 served in 0.80 s: I don't have that information; I'm passing your question to the team.
+1798119986.460 INFO message 63 served in 6.03 s: The shipping cost for an order of $45 to Honolulu is $14.95 with delivery taking 5-7 business days.
+1798119987.267 INFO message 64 served in 0.81 s: I don't have that information; I'm passing your question to the team.
+1798119995.197 INFO message 65 served in 7.93 s: Your order NC-10990 is currently in return progress and was expected to be delivered on 2026-09-23. The refund is expect
+1798120001.477 INFO message 66 served in 6.28 s: The shipping cost for an order of $120 to Honolulu is $14.95 with delivery taking 5-7 business days.
+1798120009.963 INFO message 67 served in 8.49 s: Your order NC-11302 is delayed due to out of stock in size L. It was placed on 2026-09-29 and is expected to deliver on 
+1798120015.994 INFO message 68 served in 6.03 s: The shipping cost for an order of $30 to Chicago is $4.95 with delivery in 2-3 business days.
+1798120021.965 INFO message 69 served in 5.97 s: The shipping cost for an order of $120 to Sacramento is $0. Delivery takes 2-3 business days.
+1798120027.889 INFO message 70 served in 5.92 s: Your order NC-10544 has been delivered. It arrived on September 4, 2026, in Boise.
+1798120028.701 INFO message 71 served in 0.81 s: I don't have that information; I'm passing your question to the team.
+1798120029.464 INFO message 72 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120030.250 INFO message 73 served in 0.79 s: I don't have that information; I'm passing your question to the team.
+1798120036.431 INFO message 74 served in 6.18 s: The shipping cost for an order of $30 to Honolulu is $14.95 with delivery taking 5-7 business days.
+1798120044.067 INFO message 75 served in 7.64 s: Your order NC-11340 is shipped and is expected to deliver on October 14, 2026. Track it using the number PE-77120 with P
+1798120044.832 INFO message 76 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120045.596 INFO message 77 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120046.392 INFO message 78 served in 0.80 s: I don't have that information; I'm passing your question to the team.
+1798120047.226 INFO message 79 served in 0.83 s: I don't have that information; I'm passing your question to the team.
+1798120053.416 INFO message 80 served in 6.19 s: The shipping cost for an order of $45 to Honolulu is $14.95 with delivery taking 5-7 business days.
+1798120058.138 INFO message 81 served in 4.72 s: No, the City 3 in size L is currently out of stock.
+1798120066.926 INFO message 82 served in 8.79 s: Order NC-11215, placed by Anna Price on October 1, 2026, was canceled by the customer. A refund of $89 was issued on Oct
+1798120069.420 INFO message 83 served in 2.49 s: I don't have that information; I'm passing your question to the team.
+1798120070.199 INFO message 84 served in 0.78 s: I don't have that information; I'm passing your question to the team.
+1798120070.984 INFO message 85 served in 0.78 s: I don't have that information; I'm passing your question to the team.
+1798120076.770 INFO message 86 served in 5.79 s: The shipping cost for an order of $45 to Chicago is $4.95 with delivery in 2-3 business days.
+1798120077.520 INFO message 87 served in 0.75 s: I don't have that information; I'm passing your question to the team.
+1798120078.307 INFO message 88 served in 0.79 s: I don't have that information; I'm passing your question to the team.
+1798120079.122 INFO message 89 served in 0.82 s: I don't have that information; I'm passing your question to the team.
+1798120081.914 INFO message 90 served in 2.79 s: I don't have that information; I'm passing your question to the team.
+1798120084.364 INFO message 91 served in 2.45 s: I don't have that information; I'm passing your question to the team.
+1798120085.117 INFO message 92 served in 0.75 s: I don't have that information; I'm passing your question to the team.
+1798120092.929 INFO message 93 served in 7.81 s: Your order NC-11020 for an Aero 3 has been delivered to Portland. It was shipped on September 8, 2026, and delivered on 
+1798120093.711 INFO message 94 served in 0.78 s: I don't have that information; I'm passing your question to the team.
+1798120099.939 INFO message 95 served in 6.23 s: The shipping cost for an order of $45 to Honolulu is $14.95 with delivery taking 5-7 business days.
+1798120105.581 INFO message 96 served in 5.64 s: The shipping cost for an order of $80 to Chicago is $0. Delivery takes 2-3 business days.
+1798120106.341 INFO message 97 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120111.118 INFO message 98 served in 4.78 s: No, the City 3 in size L is currently out of stock.
+1798120118.976 INFO message 99 served in 7.86 s: Your order NC-10482 for a City 5 bicycle has been delivered. It was shipped on September 14, 2026, and delivered to Seat
+1798120119.737 INFO message 100 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120125.466 INFO message 101 served in 5.73 s: The shipping cost for an order of $45 to Boston is $4.95 with 2-3 business day delivery.
+1798120126.214 INFO message 102 served in 0.75 s: I don't have that information; I'm passing your question to the team.
+1798120130.776 INFO message 103 served in 4.56 s: No, the City 3 in size L is currently out of stock.
+1798120133.167 INFO message 104 served in 2.39 s: I don't have that information; I'm passing your question to the team.
+1798120133.947 INFO message 105 served in 0.78 s: I don't have that information; I'm passing your question to the team.
+1798120139.403 INFO message 106 served in 5.46 s: Your order NC-11107 is shipped and expected to arrive on October 9, 2026.
+1798120140.165 INFO message 107 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120140.952 INFO message 108 served in 0.79 s: I don't have that information; I'm passing your question to the team.
+1798120141.716 INFO message 109 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120142.467 INFO message 110 served in 0.75 s: I don't have that information; I'm passing your question to the team.
+1798120143.228 INFO message 111 served in 0.76 s: I don't have that information; I'm passing your question to the team.
+1798120147.931 INFO message 112 served in 4.70 s: Yes, there are 3 City 5 bikes left in size M.
+1798120155.837 INFO message 113 served in 7.91 s: Your order NC-11020 for an Aero 3 has been delivered to Portland. It was shipped on September 8, 2026, and delivered on 
+1798120164.210 INFO message 114 served in 8.37 s: Your order NC-11215 was canceled by you on October 1, 2026. A refund of $89 was issued on October 3, 2026, and the order
+1798120171.188 INFO message 115 served in 6.98 s: Your order NC-11020 for an Aero 3 has been delivered. It arrived on September 11, 2026, in Portland.
+1798120172.199 INFO message 116 served in 1.01 s: I don't have that information; I'm passing your question to the team.
+1798120173.094 INFO message 117 served in 0.90 s: I don't have that information; I'm passing your question to the team.
+1798120173.951 INFO message 118 served in 0.86 s: I don't have that information; I'm passing your question to the team.
+1798120174.734 INFO message 119 served in 0.78 s: I don't have that information; I'm passing your question to the team.
+1798120179.636 INFO message 120 served in 4.90 s: No, the City 3 in size L is currently out of stock.
+1798120184.209 INFO message 121 served in 4.57 s: Yes, the e-bike battery is covered under a 2-year warranty from delivery. It must maintain at least 70% of its capacity 
+1798120188.632 INFO message 122 served in 4.42 s: The price of a basic bike tune-up is $35. The first tune-up for bikes bought at North Cycles is free if done within six 
+1798120191.795 INFO message 123 served in 3.16 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120196.018 INFO message 124 served in 4.22 s: The price of a basic bike tune-up is $35. The first tune-up for bikes bought at North Cycles is free if done within six 
+1798120201.720 INFO message 125 served in 5.70 s: Yes, reference UR-5310 (Folding 20) is in stock with 6 units available. No restock is planned.
+1798120204.708 INFO message 126 served in 2.99 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120209.255 INFO message 127 served in 4.55 s: Yes, the e-bike battery is covered under a 2-year warranty from delivery. It must maintain at least 70% of its capacity 
+1798120213.527 INFO message 128 served in 4.27 s: You must note the damage on the carrier's delivery receipt before signing and report it within 48 hours of delivery with
+1798120216.873 INFO message 129 served in 3.35 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120223.598 INFO message 130 served in 6.73 s: The basic tune-up costs $35 and includes adjusting the gears and brakes, lubricating the drivetrain, and checking tire p
+1798120232.487 INFO message 131 served in 8.89 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798120237.866 INFO message 132 served in 5.38 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120245.376 INFO message 133 served in 7.51 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798120251.236 INFO message 134 served in 5.86 s: Yes, there are 3 City 5 bikes left in size M.
+1798120256.254 INFO message 135 served in 5.02 s: Yes, the original shipping costs are only refunded if the whole order is returned. If you return just one item, the ship
+1798120259.342 INFO message 136 served in 3.09 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120262.565 INFO message 137 served in 3.22 s: Yes, we are open on Saturday mornings from 10 a.m. to 2 p.m.
+1798120268.649 INFO message 138 served in 6.08 s: The basic tune-up costs $35 and includes adjusting the gears and brakes, lubricating the drivetrain, and checking tire p
+1798120270.158 INFO message 139 served in 1.51 s: I don't have that information; I'm passing your question to the team.
+1798120271.346 INFO message 140 served in 1.19 s: I don't have that information; I'm passing your question to the team.
+1798120280.467 INFO message 141 served in 9.12 s: Order NC-11215, placed by Anna Price on October 1, 2026, was canceled by the customer. A refund of $89 was issued on Oct
+1798120285.888 INFO message 142 served in 5.42 s: Yes, purchases over $300 can be financed over 3, 6, or 12 months with interest-free financing, so a $900 bike can be fin
+1798120290.155 INFO message 143 served in 4.27 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798120297.933 INFO message 144 served in 7.78 s: If the package arrives broken or defective, you must report it within 48 hours of delivery with a photo of the damage; w
+1798120303.608 INFO message 145 served in 5.67 s: Your order NC-11340 is shipped and expected to arrive on October 14, 2026.
+1798120307.832 INFO message 146 served in 4.22 s: The battery warranty is 2 years from delivery, and it covers manufacturing defects, including maintaining at least 70% o
+1798120312.944 INFO message 147 served in 5.11 s: If the box arrives dented, you must note the damage on the carrier's delivery receipt before signing and report it withi
+1798120319.772 INFO message 148 served in 6.83 s: Sorry, I couldn't check the stock status for reference UR-5310 at this time. Please try again later or contact us direct
+1798120325.517 INFO message 149 served in 5.74 s: Your order NC-10871 is shipped and expected to arrive on October 10, 2026.
+1798120331.773 INFO message 150 served in 6.26 s: I'm sorry, but I currently can't check the stock for the Mountain 29 in size XL. Please try again later or contact us di
+1798120338.052 INFO message 151 served in 6.28 s: The shipping cost for an order of $30 to Sacramento is $4.95 with delivery in 2-3 business days.
+1798120342.335 INFO message 152 served in 4.28 s: You must note the damage on the carrier's delivery receipt before signing and report it within 48 hours of delivery with
+1798120346.723 INFO message 153 served in 4.39 s: Yes, the e-bike battery is covered under a 2-year warranty from delivery. It must maintain at least 70% of its capacity 
+1798120351.444 INFO message 154 served in 4.72 s: Yes, the bikes arrive 90% assembled: you only need to attach the handlebars and the pedals. We include the tools and a v
+1798120359.151 INFO message 155 served in 7.71 s: Your order NC-11033 for an E-City 400 and U-Lock is currently processing and is expected to deliver on October 13, 2026,
+1798120365.286 INFO message 156 served in 6.14 s: The shipping cost for an order of $45 to Chicago is $4.95 with delivery in 2-3 business days.
+1798120366.412 INFO message 157 served in 1.13 s: I don't have that information; I'm passing your question to the team.
+1798120372.450 INFO message 158 served in 6.04 s: The shipping cost for an order of $30 to Austin is $4.95 with delivery in 2-3 business days.
+1798120379.034 INFO message 159 served in 6.58 s: Your order NC-10482 for a City 5 bicycle has been delivered. It arrived on September 17, 2026, in Seattle.
+1798120383.471 INFO message 160 served in 4.44 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798120389.134 INFO message 161 served in 5.66 s: If the box arrives dented, you must note the damage on the carrier's delivery receipt before signing and report it withi
+1798120393.097 INFO message 162 served in 3.96 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120395.448 INFO message 163 served in 2.35 s: We reply within 48 business hours at most.
+1798120398.786 INFO message 164 served in 3.34 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120406.844 INFO message 165 served in 8.06 s: Your order NC-11302 is delayed. It's currently stuck because the size L Mountain 29 is out of stock, with an expected de
+1798120411.310 INFO message 166 served in 4.47 s: The battery warranty is 2 years from delivery, and it covers manufacturing defects, including maintaining at least 70% o
+1798120419.923 INFO message 167 served in 8.61 s: Your order NC-10871 is shipped and is being delivered by SwiftShip. It is expected to arrive by October 10, 2026. Use tr
+1798120426.857 INFO message 168 served in 6.93 s: Sorry, I'm unable to check the current stock of City 5 bikes in size M at this time. Please call the store directly for 
+1798120430.036 INFO message 169 served in 3.18 s: No, North Cycles never stores card details. Card payments are processed through a secure payment gateway.
+1798120436.264 INFO message 170 served in 6.23 s: Sorry, I'm unable to check the current stock of Folding 20 bikes at this time. Please try again later or contact us dire
+1798120442.804 INFO message 171 served in 6.54 s: The shipping cost for an order of $45 to Sacramento is $4.95 with 2-3 business day delivery.
+1798120449.678 INFO message 172 served in 6.87 s: The range of an e-bike on one charge varies by model, with the E-City 600 offering up to 75 miles and the E-Folding offe
+1798120456.077 INFO message 173 served in 6.40 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798120461.067 INFO message 174 served in 4.99 s: You have 30 days from delivery to return a bicycle, as long as it is unused, in its original packaging, and has not exce
+1798120465.737 INFO message 175 served in 4.67 s: Yes, you can pay for a $900 bike over 12 months with interest-free financing, as long as the purchase amount exceeds $30
+1798120472.277 INFO message 176 served in 6.54 s: Sorry, I couldn't check the stock for the City 3 in size S at this time. Please try again later or contact us directly.
+1798120477.311 INFO message 177 served in 5.03 s: Yes, you can pick up your order at the store. Choose “In-store pickup” at checkout, and we'll let you know when it's rea
+1798120485.626 INFO message 178 served in 8.32 s: Your order NC-11340 is shipped and being delivered by Parcel Express. It is expected to arrive on October 14, 2026. Use 
+1798120491.822 INFO message 179 served in 6.19 s: The shipping cost for an order of $30 to Denver is $4.95 with delivery in 2-3 business days.
+1798120496.438 INFO message 180 served in 4.62 s: You have 30 days from delivery to return a bicycle, as long as it is unused, in its original packaging, and has not exce
+1798120497.570 INFO message 181 served in 1.13 s: I don't have that information; I'm passing your question to the team.
+1798120500.646 INFO message 182 served in 3.08 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120508.543 INFO message 183 served in 7.90 s: Your order NC-10871 is shipped and is being delivered by SwiftShip. It is expected to arrive by October 10, 2026. Use tr
+1798120514.753 INFO message 184 served in 6.21 s: Order NC-11215 was canceled by the customer and never shipped. A refund was issued on October 3, 2026.
+1798120522.587 INFO message 185 served in 7.83 s: If the package arrives broken or defective, you must report it within 48 hours of delivery with a photo of the damage; w
+1798120528.703 INFO message 186 served in 6.12 s: The shipping cost for an order of $120 to Chicago is $0. Delivery takes 2-3 business days.
+1798120536.833 INFO message 187 served in 8.13 s: Your order NC-11033 for an E-City 400 and U-Lock is currently processing and is expected to deliver on October 13, 2026,
+1798120539.442 INFO message 188 served in 2.61 s: The store opens at 10 a.m. on Saturdays.
+1798120543.645 INFO message 189 served in 4.20 s: The battery warranty is 2 years from delivery, and it covers manufacturing defects, including maintaining at least 70% o
+1798120549.899 INFO message 190 served in 6.25 s: Yes, the City 3 in size S is in stock. There are 2 units available.
+1798120555.748 INFO message 191 served in 5.85 s: We have 6 Folding 20 bikes left in stock.
+1798120560.223 INFO message 192 served in 4.48 s: Yes, we are open on Saturday mornings from 10 a.m. to 2 p.m.
+1798120561.438 INFO message 193 served in 1.22 s: I don't have that information; I'm passing your question to the team.
+1798120568.611 INFO message 194 served in 7.17 s: The shipping cost for an order of $45 to Austin is $4.95 with 2-3 business day delivery.
+1798120574.474 INFO message 195 served in 5.86 s: The shipping cost for an order of $120 to Austin is $0. Delivery takes 2-3 business days.
+1798120579.135 INFO message 196 served in 4.66 s: You have 30 days from delivery to return a bicycle, as long as it is unused, in its original packaging, and has not exce
+1798120586.535 INFO message 197 served in 7.40 s: If the package arrives broken or defective, you must report it within 48 hours of delivery with a photo of the damage; w
+1798120589.610 INFO message 198 served in 3.08 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120595.965 INFO message 199 served in 6.35 s: Your order NC-10990 is currently in return progress. It is expected to be refunded by October 14, 2026.
+1798120601.684 INFO message 200 served in 5.72 s: I don't have that information; I'm passing your question to the team.
+1798120612.222 INFO message 201 served in 10.54 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798120624.760 INFO message 202 served in 12.54 s: The shipping cost for an order of $45 to Denver is $4.95 with 2-3 business day delivery.
+1798120636.224 INFO message 203 served in 11.46 s: Yes, purchases over $300 can be financed over 3, 6, or 12 months with interest-free financing, so a $900 bike can be fin
+1798120645.599 INFO message 204 served in 9.37 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120657.652 INFO message 205 served in 12.05 s: The shipping cost for an order of $80 to Austin is $0. Delivery takes 2-3 business days.
+1798120669.921 INFO message 206 served in 12.27 s: The shipping cost for an order of $80 to Honolulu is $14.95 with delivery taking 5-7 business days.
+1798120681.831 INFO message 207 served in 11.91 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798120693.787 INFO message 208 served in 11.96 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798120703.222 INFO message 209 served in 9.43 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798120714.989 INFO message 210 served in 11.77 s: Yes, you can pick up your order at the store by choosing “In-store pickup” at checkout. We'll let you know when it's rea
+1798120726.832 INFO message 211 served in 11.84 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798120742.425 INFO message 212 served in 15.59 s: Order NC-11215, placed by Anna Price on October 1, 2026, was canceled by the customer. A refund of $89 was issued on Oct
+1798120753.005 INFO message 213 served in 10.58 s: You must note the damage on the carrier's delivery receipt before signing and report it within 48 hours of delivery with
+1798120764.117 INFO message 214 served in 11.11 s: Yes, the bikes arrive 90% assembled: you only need to attach the handlebars and the pedals. We include the tools and a v
+1798120774.503 INFO message 215 served in 10.39 s: Yes, you can buy online and pick up your order in store by choosing “In-store pickup” at checkout.
+1798120787.137 INFO message 216 served in 12.63 s: The shipping cost for an order of $45 to Denver is $4.95 with 2-3 business day delivery.
+1798120798.879 INFO message 217 served in 11.74 s: Yes, you can pick up your order at the store by choosing “In-store pickup” at checkout. We'll let you know when it's rea
+1798120810.828 INFO message 218 served in 11.95 s: Your order NC-11107 is shipped and expected to arrive on October 9, 2026.
+1798120821.191 INFO message 219 served in 10.36 s: The bikes arrive 90% assembled; you only need to attach the handlebars and the pedals. We include the tools and a video 
+1798120833.843 INFO message 220 served in 12.65 s: The shipping cost for an order of $120 to Chicago is $0. Delivery takes 2-3 business days.
+1798120845.763 INFO message 221 served in 11.92 s: Yes, the City 3 in size S is in stock. There are 2 units available.
+1798120856.794 INFO message 222 served in 11.03 s: Yes, you can pick up your order at the store. Choose “In-store pickup” at checkout, and we'll let you know when it's rea
+1798120870.338 INFO message 223 served in 13.54 s: Your order NC-11340 is shipped and expected to arrive on October 14, 2026.
+1798120884.494 INFO message 224 served in 14.16 s: Your order NC-10544 has been delivered. It arrived on September 4, 2026, in Boise.
+1798120894.010 INFO message 225 served in 9.52 s: The store is open on Saturdays from 10 a.m. to 2 p.m.
+1798120907.178 INFO message 226 served in 13.17 s: The shipping cost for an order of $120 to Austin is $0. Delivery takes 2-3 business days.
+1798120917.883 INFO message 227 served in 10.71 s: We have 6 Folding 20 bikes left in stock.
+1798120927.266 INFO message 228 served in 9.38 s: No, North Cycles never stores card details. Card payments are processed through a secure payment gateway.
+1798120939.569 INFO message 229 served in 12.30 s: The shipping cost for an order of $45 to Boston is $4.95 with 2-3 business day delivery.
+1798120951.906 INFO message 230 served in 12.34 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798120964.586 INFO message 231 served in 12.68 s: Your order NC-11033 is currently processing and is expected to arrive on October 13, 2026.
+1798120977.962 INFO message 232 served in 13.38 s: The reference UR-5120 (City 3) is in stock for size S (2 units) and M (4 units). Size L is currently out of stock. No re
+1798120989.067 INFO message 233 served in 11.11 s: If the box arrives dented, you must note the damage on the carrier's delivery receipt before signing and report it withi
+1798121000.838 INFO message 234 served in 11.77 s: You have 30 calendar days from delivery to return a bike without having to give a reason, as long as it is unused, with 
+1798121010.327 INFO message 235 served in 9.49 s: You can return the bike within 30 calendar days from delivery without having to give a reason.
+1798121022.796 INFO message 236 served in 12.47 s: The shipping cost for an order of $30 to Chicago is $4.95 with delivery in 2-3 business days.
+1798121036.468 INFO message 237 served in 13.67 s: The reference UR-5150 (City 5) is currently in stock for size M (3 units) and size L (1 unit). Size S is out of stock. N
+1798121046.594 INFO message 238 served in 10.13 s: The battery warranty is 2 years from delivery, and it covers manufacturing defects, including maintaining at least 70% o
+1798121058.610 INFO message 239 served in 12.02 s: The shipping cost for an order of $45 to Austin is $4.95 with 2-3 business day delivery.

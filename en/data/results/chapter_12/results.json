@@ -1,0 +1,87 @@
+{
+ "chapter 1": {
+  "messages": 450,
+  "outcomes": {
+   "right": 58,
+   "wrong": 4,
+   "late": 357,
+   "error": 31
+  },
+  "on time": 62,
+  "right among served": 0.935,
+  "p50": 715.23,
+  "p95": 1137.43,
+  "maximum": 1231.77,
+  "minutes": 43.6,
+  "cache": 0,
+  "degraded": 0,
+  "cost": {
+   "gpu": 0.255,
+   "api": 0.0,
+   "per thousand messages": 0.57
+  },
+  "canary": {
+   "current": {
+    "messages": 383,
+    "right": 54,
+    "sent to large": 0,
+    "off topic": 8
+   },
+   "new": {
+    "messages": 37,
+    "right": 4,
+    "sent to large": 0,
+    "off topic": 0
+   }
+  },
+  "engine failures": {
+   "hung": 12,
+   "out of memory": 7,
+   "cut off": 7
+  },
+  "stock down": 24
+ },
+ "production": {
+  "messages": 450,
+  "outcomes": {
+   "right": 419,
+   "wrong": 29,
+   "fallback": 2
+  },
+  "on time": 448,
+  "right among served": 0.935,
+  "p50": 0.07,
+  "p95": 8.48,
+  "maximum": 27.59,
+  "minutes": 32.9,
+  "cache": 241,
+  "degraded": 0,
+  "cost": {
+   "gpu": 0.192,
+   "api": 0.009,
+   "per thousand messages": 0.45
+  },
+  "canary": {
+   "current": {
+    "messages": 383,
+    "right": 355,
+    "sent to large": 29,
+    "off topic": 0
+   },
+   "new": {
+    "messages": 37,
+    "right": 34,
+    "sent to large": 1,
+    "off topic": 0
+   }
+  },
+  "engine failures": {
+   "hung": 4,
+   "out of memory": 2,
+   "cut off": 1
+  },
+  "stock down": 2,
+  "large calls": 32,
+  "gateway errors": {}
+ }
+}

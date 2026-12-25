@@ -1,0 +1,81 @@
+{
+ "A": {
+  "right": 279,
+  "of": 302,
+  "right distinct": 139,
+  "of distinct": 153,
+  "seconds_p50": 9.41,
+  "seconds_p95": 14.52,
+  "characters": 118
+ },
+ "B": {
+  "right": 284,
+  "of": 302,
+  "right distinct": 141,
+  "of distinct": 153,
+  "seconds_p50": 14.015,
+  "seconds_p95": 22.35,
+  "characters": 246,
+  "ten_examples": {
+   "better": 0.1577,
+   "same": 0.8423,
+   "worse": 0.0
+  },
+  "mcnemar": {
+   "wins": 5,
+   "losses": 0,
+   "p": 0.0625
+  },
+  "mcnemar distinct": {
+   "wins": 2,
+   "losses": 0,
+   "p": 0.5
+  },
+  "ab_size": 3616,
+  "canary": {
+   "rollback": 1.0,
+   "exposed": 50.0,
+   "queries": 990.5
+  },
+  "canary always looking": {
+   "rollback": 1.0,
+   "exposed": 11.0,
+   "queries": 238.0
+  }
+ },
+ "C": {
+  "right": 283,
+  "of": 302,
+  "right distinct": 140,
+  "of distinct": 153,
+  "seconds_p50": 9.52,
+  "seconds_p95": 13.72,
+  "characters": 132,
+  "ten_examples": {
+   "better": 0.1288,
+   "same": 0.8712,
+   "worse": 0.0
+  },
+  "mcnemar": {
+   "wins": 4,
+   "losses": 0,
+   "p": 0.125
+  },
+  "mcnemar distinct": {
+   "wins": 1,
+   "losses": 0,
+   "p": 1.0
+  },
+  "ab_size": 5780,
+  "canary": {
+   "rollback": 0.0,
+   "exposed": null,
+   "queries": null
+  },
+  "canary always looking": {
+   "rollback": 0.0225,
+   "exposed": 11,
+   "queries": 261
+  }
+ }
+}

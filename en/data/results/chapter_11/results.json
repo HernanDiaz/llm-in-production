@@ -1,0 +1,39 @@
+{
+ "no failures": {
+  "right": 300,
+  "wrong": 26
+ },
+ "with failures": {
+  "right": 192,
+  "late": 81,
+  "cut off": 23,
+  "wrong": 20,
+  "error": 10
+ },
+ "resilient": {
+  "right": 264,
+  "fallback": 39,
+  "wrong": 23
+ },
+ "leaks": {
+  "no failures": {
+   "messages with data": 40,
+   "in the log": 40
+  },
+  "with failures": {
+   "messages with data": 40,
+   "in the log": 40
+  },
+  "resilient": {
+   "messages with data": 40,
+   "in the log": 0
+  }
+ },
+ "compliance": {
+  "lines": 326,
+  "deleted after a month": 326,
+  "audit": 43,
+  "whole chain": true,
+  "changed line detected": 3
+ }
+}
