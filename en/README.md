@@ -7,6 +7,10 @@
     <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" alt="Python">
     <img src="https://img.shields.io/badge/Colab-free%20T4%20GPU-orange?logo=googlecolab" alt="Colab">
   </p>
+  <p>
+    <a href="https://www.amazon.com/dp/B0HXVKTZNQ"><img src="https://img.shields.io/badge/Amazon-Paperback-FF9900?logo=amazon&logoColor=white" alt="Paperback on Amazon"></a>
+    <a href="https://www.amazon.com/dp/B0HXTFFST6"><img src="https://img.shields.io/badge/Amazon-Kindle-FF9900?logo=amazon&logoColor=white" alt="Kindle on Amazon"></a>
+  </p>
 </div>
 
 Notebooks, code and data of the book **AI in Production**. An application with a language model works in the notebook. Then the customers arrive: many at once, in a hurry and at any time of day. The book teaches you to take it to production and answers with measurements the questions that come up then: how long it takes, how much it costs, how many customers it can handle and how you know that it has started giving bad answers.
@@ -64,6 +68,26 @@ en/
 North Cycles, its customers and all its data are fictional, including the emails, phone numbers and SSNs that appear in some messages.
 
 ---
+
+<!-- serie:inicio -->
+## The series
+
+This book belongs to the **AI in Practice** series and opens its **Production** track. It can be read on its own. The others, from the **LLM Applications** track, teach how to build what is put into production here.
+
+| No. | Book | Code | Amazon |
+|---|---|---|---|
+| 5 | Building Applications with Language Models | [llm-engineering](https://github.com/HernanDiaz/llm-engineering/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HMX9N1KQ) · [Kindle](https://www.amazon.com/dp/B0HMX44VJ4) |
+| 6 | Tools, MCP and Skills | [ai-tools-mcp-skills](https://github.com/HernanDiaz/ai-tools-mcp-skills/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HPDSVBL3) · [Kindle](https://www.amazon.com/dp/B0GX32NW6F) |
+| 7 | Agents I: Foundations | [ai-agents-foundations](https://github.com/HernanDiaz/ai-agents-foundations/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HNHQY37X) · [Kindle](https://www.amazon.com/dp/B0HNHGF8PV) |
+| 8 | Agents II: Working with Agents on Real Projects | [ai-agents-real-projects](https://github.com/HernanDiaz/ai-agents-real-projects/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HR182MD5) · [Kindle](https://www.amazon.com/dp/B0HR1BF9CG) |
+| 9 | Multi-Agent Systems | [multi-agent-systems](https://github.com/HernanDiaz/multi-agent-systems/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HVR6QFXN) · [Kindle](https://www.amazon.com/dp/B0HVQZ46SJ) |
+| 15 | **AI in Production** (this book) | [llm-in-production](https://github.com/HernanDiaz/llm-in-production/tree/main/en) | [Paperback](https://www.amazon.com/dp/B0HXVKTZNQ) · [Kindle](https://www.amazon.com/dp/B0HXTFFST6) |
+
+Did the book help you? An honest review on Amazon, even a two-line one, goes a long way in helping other readers find it: [write a review](https://www.amazon.com/review/create-review/?asin=B0HXTFFST6).
+
+---
+
+<!-- serie:fin -->
 
 ## License
 
